@@ -1,0 +1,8 @@
+{
+  "name": "digitalflowmeter-net-code",
+  "compatibility_date": "2025-12-01",
+  "assets": {
+    "directory": "./build",
+    "not_found_handling": "single-page-application"
+  }
+}
