@@ -175,7 +175,7 @@ const PaddleWheelVsElectromagneticBlog = () => {
         <meta property="og:url" content={CANONICAL_URL} />
         <meta
           property="og:image"
-          content="https://digitalflowmeter.net/images/blogs/paddle-vs-em-flow-meter.jpg"
+          content="https://digitalflowmeter.net/images/blogs/paddle-vs-em-flow-meter.webp"
         />
         <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
@@ -198,7 +198,7 @@ const PaddleWheelVsElectromagneticBlog = () => {
           </div>
           <div className="hero-image">
             <img
-              src="/images/blogs/paddle-vs-em-flow-meter.jpg"
+              src="/images/blogs/paddle-vs-em-flow-meter.webp"
               alt="Cutaway comparison between Paddle Wheel Flow Sensor and Electromagnetic Flow Meter by Nuclus Control"
             />
           </div>
@@ -246,7 +246,7 @@ const PaddleWheelVsElectromagneticBlog = () => {
             <h2>How Each Technology Works</h2>
             <figure style={{ margin: "20px 0", textAlign: "center" }}>
               <img
-                src="/images/blogs/paddle-vs-em-flow-meter.jpg"
+                src="/images/blogs/paddle-vs-em-flow-meter.webp"
                 alt="Technical cutaway: Paddle wheel rotor sensor vs full-bore electromagnetic coil flow meter"
                 style={{
                   width: "100%",
@@ -413,8 +413,9 @@ const PaddleWheelVsElectromagneticBlog = () => {
             </p>
             <figure style={{ margin: "20px 0", textAlign: "center" }}>
               <img
-                src="/images/blogs/nuclus-pipeline-telemetry.jpg"
+                src="/images/blogs/nuclus-pipeline-telemetry.webp"
                 alt="Nuclus Control pipeline flow meter connected via RS485 MODBUS to Telemetry Unit and Monitoring Dashboard"
+                loading="lazy"
                 style={{
                   width: "100%",
                   borderRadius: "10px",

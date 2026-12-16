@@ -55,6 +55,25 @@ function RedirectHandler() {
 }
 
 function App() {
+  React.useEffect(() => {
+    const blockImgContext = (e) => {
+      if (e.target && e.target.tagName === "IMG") {
+        e.preventDefault();
+      }
+    };
+    const blockImgDrag = (e) => {
+      if (e.target && e.target.tagName === "IMG") {
+        e.preventDefault();
+      }
+    };
+    document.addEventListener("contextmenu", blockImgContext);
+    document.addEventListener("dragstart", blockImgDrag);
+    return () => {
+      document.removeEventListener("contextmenu", blockImgContext);
+      document.removeEventListener("dragstart", blockImgDrag);
+    };
+  }, []);
+
   return (
     <>
       <Helmet>
