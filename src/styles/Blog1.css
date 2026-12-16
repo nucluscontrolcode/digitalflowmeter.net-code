@@ -13,42 +13,51 @@
   /* ----------------------- */
   .blog1-container .hero-section {
     background-color: #fff;
-    padding: 40px 20px;
-    border-bottom: 2px solid #ffcce0;
+    padding: 44px 20px 36px;
+    border-bottom: 2px solid #e2e8f0;
   }
   
   .blog1-container .hero-content {
     max-width: 1200px;
     margin: 0 auto;
+    padding: 0;
+    height: auto;
     display: flex;
+    flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
+    gap: 32px;
   }
   
   .blog1-container .hero-text {
-    flex: 1 1 500px;
+    flex: 1 1 460px;
   }
   
   .blog1-container .hero-text h1 {
     font-size: 2rem;
-    margin-bottom: 15px;
-    color: #007bff;
+    line-height: 1.25;
+    margin-top: 0;
+    margin-bottom: 14px;
+    color: #1e40af;
+    text-shadow: none;
   }
   
   .blog1-container .hero-description {
-    font-size: 1.1rem;
-    line-height: 1.5;
-    color: #333;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #334155;
+    margin-bottom: 0;
+    text-shadow: none;
   }
   
   .blog1-container .hero-image {
-    flex: 0 0 auto;
-    max-width: 300px;
-    border: 2px solid #ccc;
-    border-radius: 6px;
+    flex: 1 1 400px;
+    max-width: 500px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
     overflow: hidden;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
   }
   
   .blog1-container .hero-image img {
