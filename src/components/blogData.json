@@ -1,5 +1,13 @@
 [
   {
+    "ID": "paddle-wheel-vs-electromagnetic-flow-meter",
+    "Author": "Nuclus Team",
+    "Date": "2026-12-16",
+    "Tags": "Paddle Wheel, Electromagnetic, Flow Meter Guide, MODBUS",
+    "Title": "Paddle Wheel vs. Electromagnetic Flow Meter: Which One Fits Your Plant?",
+    "Excerpt": "Compare Paddle Wheel vs. Electromagnetic flow meters across fluid type, solids tolerance, accuracy, pressure drop, pricing, and MODBUS RS485 integration."
+  },
+  {
     "ID": "tds-controllers-for-water-treatment-plants",
     "Author": "Nuclus Team",
     "Date": "2023-03-15",

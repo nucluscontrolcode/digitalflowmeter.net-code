@@ -37,6 +37,7 @@ import TdsControllersForWaterTreatmentPlants from "./pages/tds-controllers-for-w
 import PaddleWheelFlowmetersForSmartFarmingInIndia from "./pages/paddle-wheel-flowmeters-for-smart-farming-in-india";
 import HowBatteryOperatedFlowMetersImproveWaterFlowMeasurementInIndustrialPlants from "./pages/how-battery-operated-flow-meters-improve-water-flow-measurement-in-industrial-plants";
 import PaddleWheelFlowmeterForWaterFlowMeasurementSupplierInPune from "./pages/paddle-wheel-flowmeter-for-water-flow-measurement-supplier-in-pune";
+import PaddleWheelVsElectromagneticBlog from "./pages/paddle-wheel-vs-electromagnetic-flow-meter";
 
 // ◀️ RedirectHandler reads `?redirect=` and navigates there
 function RedirectHandler() {
@@ -123,6 +124,10 @@ function App() {
           <Route
             path="/blogs/paddle-wheel-flowmeter-for-water-flow-measurement-supplier-in-pune"
             element={<PaddleWheelFlowmeterForWaterFlowMeasurementSupplierInPune />}
+          />
+          <Route
+            path="/blogs/paddle-wheel-vs-electromagnetic-flow-meter"
+            element={<PaddleWheelVsElectromagneticBlog />}
           />
 
           {/* Fallback within app */}

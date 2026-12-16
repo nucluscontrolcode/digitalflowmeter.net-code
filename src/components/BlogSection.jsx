@@ -49,7 +49,7 @@ const BlogSection = () => {
     "@context": "https://schema.org",
     "@type": "Blog",
     "name": "NUCLUS CONTROL Blog",
-    "url": "https://yourdomain.com/blogs",
+    "url": "https://digitalflowmeter.net/blogs",
     "description": "Read the latest updates and insights from our team at NUCLUS CONTROL.",
     "blogPost": blogData.slice(0, visiblePosts).map((post) => ({
       "@type": "BlogPosting",
@@ -57,7 +57,7 @@ const BlogSection = () => {
       "author": { "@type": "Person", "name": post.Author },
       "datePublished": formatDate(post.Date),
       "description": post.Excerpt,
-      "url": `https://yourdomain.com/blogs/${post.ID}`
+      "url": `https://digitalflowmeter.net/blogs/${post.ID}`
     }))
   };
 
@@ -76,7 +76,7 @@ const BlogSection = () => {
         <meta property="og:title" content="Blog - NUCLUS CONTROL" />
         <meta property="og:description" content="Insights from NUCLUS CONTROL team on products, technology, and industry trends." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://yourdomain.com/blogs" />
+        <meta property="og:url" content="https://digitalflowmeter.net/blogs" />
         <script type="application/ld+json">{JSON.stringify(blogSchema)}</script>
       </Helmet>
 
