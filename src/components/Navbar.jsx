@@ -41,29 +41,6 @@ const Navbar = () => {
 
   return (
     <>
-      <Helmet>
-        <title>Nuclus Control | Precision Flow Measurement & Control</title>
-        <meta
-          name="description"
-          content="Nuclus Control provides innovative and reliable flow measurement solutions tailored for various industries. Discover high-quality products for efficient fluid management."
-        />
-        <meta
-          name="keywords"
-          content="Nuclus Control, Flow Measurement, Fluid Control, Industrial Instruments, Flow Meter, Automation"
-        />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="author" content="Nuclus Control" />
-        <meta property="og:title" content="Nuclus Control" />
-        <meta
-          property="og:description"
-          content="Innovative Flow Control Solutions for Modern Industries"
-        />
-        <meta property="og:image" content="/nuclus_og_image.webp" />
-        <meta property="og:type" content="website" />
-        <link rel="icon" type="image/webp" href="/favicon.webp" />
-        <link rel="canonical" href="https://digitalflowmeter.net/" />
-      </Helmet>
-
       <nav className={`navbar ${!showNavbar ? "hide" : ""}`}>
         <div className="logo">
           <Link to="/" onClick={handleNavLinkClick}>

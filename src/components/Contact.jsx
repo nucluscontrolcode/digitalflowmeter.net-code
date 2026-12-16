@@ -113,13 +113,6 @@ const Contact = () => {
   if (submitted) {
     return (
       <div className="contact-form-container">
-        <Helmet>
-          <title>Contact Submitted | Nuclus Control</title>
-          <meta
-            name="description"
-            content="Your contact details were successfully submitted to Nuclus Control. Thank you for reaching out."
-          />
-        </Helmet>
         <div className="contact-form-box thank-you">
           <h2>Thank You!</h2>
           <p>Your details have been submitted successfully.</p>
@@ -130,13 +123,6 @@ const Contact = () => {
 
   return (
     <div id="contact" className="contact-form-container">
-      <Helmet>
-        <title>Contact Us | Nuclus Control</title>
-        <meta
-          name="description"
-          content="Reach out to Nuclus Control for your flow meter and process control instrument needs. Fill out our quick form to get in touch."
-        />
-      </Helmet>
       <div className="contact-form-box">
         <h2>Contact Us</h2>
         <div className="progress-bar">

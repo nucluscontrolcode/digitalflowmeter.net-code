@@ -108,43 +108,6 @@ const Industries = () => {
       itemScope
       itemType="https://schema.org/WebPage"
     >
-      <Helmet>
-        <title>Industries We Serve | Nuclus Control</title>
-
-        {/* Basic Meta */}
-        <meta
-          name="description"
-          content="Explore the diverse industries served by Nuclus Control, offering precision flow measurement and process optimization solutions."
-        />
-        <meta
-          name="keywords"
-          content="Bottling, Distillation, Filtration, Pharmaceutical, Textile, Water Treatment, Flow Measurement, Automation, Industry Solutions"
-        />
-
-        {/* Canonical */}
-        <link
-          rel="canonical"
-          href="https://digitalflowmeter.net/#industries-section"
-        />
-
-        {/* Open Graph */}
-        <meta property="og:title" content="Industries We Serve | Nuclus Control" />
-        <meta
-          property="og:description"
-          content="Explore the diverse industries served by Nuclus Control, offering precision flow measurement and process optimization solutions."
-        />
-        <meta
-          property="og:url"
-          content="https://digitalflowmeter.net/#industries-section"
-        />
-        {/* If you have a representative image, include it here: */}
-        {/* <meta property="og:image" content="https://digitalflowmeter.net/industries-banner.webp" /> */}
-
-        {/* JSON-LD Structured Data */}
-        <script type="application/ld+json">
-          {JSON.stringify(itemListSchema)}
-        </script>
-      </Helmet>
 
       {/* Section Header */}
       <header id="industries-overview">

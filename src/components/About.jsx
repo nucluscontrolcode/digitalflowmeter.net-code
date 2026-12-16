@@ -21,60 +21,6 @@ const statsData = [
 const About = () => {
   return (
     <>
-      <Helmet>
-        <title>About Us | Nuclus Control</title>
-        <meta
-          name="description"
-          content="Learn about Nuclus Control's journey since 2009 in delivering precision-engineered flow control instruments. Trusted by 5000+ customers worldwide."
-        />
-        <meta
-          name="keywords"
-          content="Nuclus Control, About Nuclus, Flow Instruments Company, Pune Manufacturer, Process Control Solutions"
-        />
-        <meta name="author" content="Nuclus Control" />
-        <meta name="robots" content="index, follow" />
-
-        {/* Open Graph */}
-        <meta property="og:title" content="About Us | Nuclus Control" />
-        <meta
-          property="og:description"
-          content="Explore Nuclus Control’s legacy in high-quality flow and process control instruments. Experience precision, innovation, and trust."
-        />
-        <meta
-          property="og:image"
-          content={`${domain}/office.webp`}
-        />
-        <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content={`${domain}/#about-section`}
-        />
-
-        {/* Canonical & Favicon */}
-        <link
-          rel="canonical"
-          href={`${domain}/#about-section`}
-        />
-        <link
-          rel="icon"
-          type="image/webp"
-          href={`${domain}/favicon.webp`}
-        />
-
-        {/* JSON-LD for this WebPage */}
-        <script type="application/ld+json">
-          {JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "WebPage",
-            name: "About Us | Nuclus Control",
-            url: `${domain}/#about-section`,
-            description:
-              "Learn about Nuclus Control’s journey since 2009 in delivering precision-engineered flow control instruments.",
-            inLanguage: "en",
-          })}
-        </script>
-      </Helmet>
-
       <section
         id="about-section"
         className="about"

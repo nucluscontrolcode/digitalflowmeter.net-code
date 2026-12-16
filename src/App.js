@@ -121,7 +121,7 @@ function App() {
       <Navbar />
       <ScrollToTop />
       <RouteTracker />
-      <div style={{ paddingTop: "100px" }}>
+      <main style={{ paddingTop: "100px" }}>
         {/* Step 1: catch any incoming `?redirect=` */}
         <Routes>
           <Route path="*" element={<RedirectHandler />} />
@@ -184,7 +184,7 @@ function App() {
           {/* Fallback within app */}
           <Route path="*" element={<Navigate to="/products" replace />} />
         </Routes>
-      </div>
+      </main>
       <Footer />
     </>
   );
