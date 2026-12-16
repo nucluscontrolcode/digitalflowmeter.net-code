@@ -439,19 +439,19 @@ const PaddleWheelVsElectromagneticBlog = () => {
             <div className="product-images">
               <div className="product-card">
                 <Link to="/products/Digital-Flow-Indicator-P181-SS">
-                  <img src="/p181-ss.webp" alt="Nuclus DigiFlow P181-SS" />
+                  <img src="/p181-SS.webp" alt="Nuclus DigiFlow P181-SS" />
                   <p>DigiFlow P181-SS (Field / Panel Indicator)</p>
                 </Link>
               </div>
               <div className="product-card">
                 <Link to="/products/Digital-Flow-Controller-P282-PP">
-                  <img src="/p282-pp.webp" alt="Nuclus DigiFlow P282-PP" />
+                  <img src="/p282-PP.webp" alt="Nuclus DigiFlow P282-PP" />
                   <p>DigiFlow P282-PP (Batch Controller)</p>
                 </Link>
               </div>
               <div className="product-card">
                 <Link to="/products/Digital-Flow-Transmitter-P383-SS">
-                  <img src="/p383-ss.webp" alt="Nuclus DigiFlow P383-SS" />
+                  <img src="/p383-SS.webp" alt="Nuclus DigiFlow P383-SS" />
                   <p>DigiFlow P383-SS (4–20mA / RS485)</p>
                 </Link>
               </div>
