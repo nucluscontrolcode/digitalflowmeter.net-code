@@ -4,7 +4,8 @@ import {
   Routes,
   Route,
   Navigate,
-  useNavigate
+  useNavigate,
+  useLocation
 } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
@@ -54,6 +55,21 @@ function RedirectHandler() {
   return null;
 }
 
+// ◀️ Track SPA route changes for GTM / GA4
+function RouteTracker() {
+  const location = useLocation();
+  React.useEffect(() => {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: "page_view",
+      page_path: location.pathname + location.search,
+      page_location: window.location.href,
+      page_title: document.title,
+    });
+  }, [location.pathname, location.search]);
+  return null;
+}
+
 function App() {
   React.useEffect(() => {
     const blockImgContext = (e) => {
@@ -66,11 +82,26 @@ function App() {
         e.preventDefault();
       }
     };
+    const trackConversionClicks = (e) => {
+      const link = e.target && e.target.closest ? e.target.closest("a") : null;
+      if (!link) return;
+      const href = (link.getAttribute("href") || "").toLowerCase();
+      window.dataLayer = window.dataLayer || [];
+      if (href.includes("wa.me") || href.includes("whatsapp")) {
+        window.dataLayer.push({ event: "whatsapp_click", link_url: href, page_path: window.location.pathname });
+      } else if (href.startsWith("mailto:")) {
+        window.dataLayer.push({ event: "email_click", link_url: href, page_path: window.location.pathname });
+      } else if (href.startsWith("tel:")) {
+        window.dataLayer.push({ event: "phone_click", link_url: href, page_path: window.location.pathname });
+      }
+    };
     document.addEventListener("contextmenu", blockImgContext);
     document.addEventListener("dragstart", blockImgDrag);
+    document.addEventListener("click", trackConversionClicks);
     return () => {
       document.removeEventListener("contextmenu", blockImgContext);
       document.removeEventListener("dragstart", blockImgDrag);
+      document.removeEventListener("click", trackConversionClicks);
     };
   }, []);
 
@@ -89,6 +120,7 @@ function App() {
       </Helmet>
       <Navbar />
       <ScrollToTop />
+      <RouteTracker />
       <div style={{ paddingTop: "100px" }}>
         {/* Step 1: catch any incoming `?redirect=` */}
         <Routes>
