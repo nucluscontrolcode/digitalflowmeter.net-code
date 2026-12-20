@@ -23,7 +23,6 @@ const homeStaticHtml = `
   </ul>
   <h2>Engineering Guides &amp; Blog</h2>
   <ul>
-    <li><a href="/blogs/digital-flow-controller-batching-guide/">Digital Flow Controller Guide (P282-PP &amp; P282-SS): Automated Batching &amp; Relay Control</a></li>
     <li><a href="/blogs/paddle-wheel-vs-electromagnetic-flow-meter/">Paddle Wheel vs. Electromagnetic Flow Meter: Which One Fits Your Plant?</a></li>
     <li><a href="/blogs/tds-controllers-for-water-treatment-plants/">How TDS Controllers Help Maintain Water Quality in Treatment Plants</a></li>
   </ul>
@@ -193,26 +192,10 @@ const routes = [
       "Engineering guides, comparisons, and tips on Digital Flow Meters, Digital Flow Controllers (P282), Paddle Wheel vs Electromagnetic meters, MODBUS RS485 telemetry, and TDS/pH control.",
     h1: "Nuclus Control Engineering Blog — Flow Meters, Controllers & Telemetry",
     highlights: [
-      "Digital Flow Controller Guide (P282-PP & P282-SS): Automated Batching & Relay Control",
       "Paddle Wheel vs. Electromagnetic Flow Meter: Which One Fits Your Plant?",
       "How TDS Controllers Help Maintain Water Quality in Treatment Plants",
       "Paddle Wheel Flowmeters for Smart Farming & Irrigation in India",
       "How Battery-Operated Flow Meters Improve Water Measurement in Industrial Plants",
-    ],
-  },
-  {
-    path: "/blogs/digital-flow-controller-batching-guide/",
-    title: "Digital Flow Controller Guide (P282-PP & P282-SS): Batching & Relay Control | Nuclus Control",
-    description:
-      "Complete engineering guide to industrial Digital Flow Controllers in India. Learn how Nuclus DigiFlow P282 automates solenoid valve batching, compare P282-PP vs P282-SS, and get pricing.",
-    ogImage: `${BASE_URL}/images/blogs/nuclus-p282-batching-schematic.webp`,
-    ogType: "article",
-    h1: "Digital Flow Controller Guide (P282-PP & P282-SS): Automated Batching & Relay Control",
-    highlights: [
-      "How closed-loop batching works: Supply Inlet -> Nuclus DigiFlow P282 -> Relay Control Signal -> Solenoid Shut-Off Valve -> Batching Tank",
-      "Side-by-side comparison of P282-PP (Polypropylene) vs P282-SS (Stainless Steel 316)",
-      "Installation checklist: valve downstream of sensor, 10D/5D straight pipe, contactor wiring for pumps",
-      "Pricing & availability in India: MOQ 1 unit, 1-10 days delivery from Nuclus Control, Pune",
     ],
   },
   {
@@ -299,7 +282,6 @@ function buildStaticBody(route) {
     <a href="/">Home</a> |
     <a href="/products/">All Digital Flow Meters</a> |
     <a href="/blogs/">Engineering Blog</a> |
-    <a href="/blogs/digital-flow-controller-batching-guide/">P282 Digital Flow Controller Guide</a> |
     <a href="/blogs/paddle-wheel-vs-electromagnetic-flow-meter/">Paddle Wheel vs Electromagnetic Guide</a>
   </nav>
   <p>Nuclus Control (Pune, India — Est. 2009) | +91 8530804143 | sales@nucluscontrol.com</p>

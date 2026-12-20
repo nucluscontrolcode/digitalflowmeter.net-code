@@ -1,13 +1,5 @@
 [
   {
-    "ID": "digital-flow-controller-batching-guide",
-    "Author": "Nuclus Team",
-    "Date": "2026-12-17",
-    "Tags": "Digital Flow Controller, P282, Batching, Relay Control",
-    "Title": "Digital Flow Controller Guide (P282-PP & P282-SS): Automated Batching & Relay Control",
-    "Excerpt": "Learn how Nuclus DigiFlow P282 automates industrial liquid batching with solenoid valve shut-off, compare P282-PP vs. P282-SS, and review wiring best practices."
-  },
-  {
     "ID": "paddle-wheel-vs-electromagnetic-flow-meter",
     "Author": "Nuclus Team",
     "Date": "2026-12-16",

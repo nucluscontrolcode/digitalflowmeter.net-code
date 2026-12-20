@@ -39,7 +39,6 @@ import PaddleWheelFlowmetersForSmartFarmingInIndia from "./pages/paddle-wheel-fl
 import HowBatteryOperatedFlowMetersImproveWaterFlowMeasurementInIndustrialPlants from "./pages/how-battery-operated-flow-meters-improve-water-flow-measurement-in-industrial-plants";
 import PaddleWheelFlowmeterForWaterFlowMeasurementSupplierInPune from "./pages/paddle-wheel-flowmeter-for-water-flow-measurement-supplier-in-pune";
 import PaddleWheelVsElectromagneticBlog from "./pages/paddle-wheel-vs-electromagnetic-flow-meter";
-import DigitalFlowControllerBatchingGuide from "./pages/digital-flow-controller-batching-guide";
 
 // ◀️ RedirectHandler reads `?redirect=` and navigates there
 function RedirectHandler() {
@@ -180,10 +179,6 @@ function App() {
           <Route
             path="/blogs/paddle-wheel-vs-electromagnetic-flow-meter"
             element={<PaddleWheelVsElectromagneticBlog />}
-          />
-          <Route
-            path="/blogs/digital-flow-controller-batching-guide"
-            element={<DigitalFlowControllerBatchingGuide />}
           />
 
           {/* Fallback within app */}
