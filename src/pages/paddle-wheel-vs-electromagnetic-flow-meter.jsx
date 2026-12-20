@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import "../styles/Blog1.css";
 
 const CANONICAL_URL =
-  "https://digitalflowmeter.net/blogs/paddle-wheel-vs-electromagnetic-flow-meter";
+  "https://digitalflowmeter.net/blogs/paddle-wheel-vs-electromagnetic-flow-meter/";
 
 const faqsData = [
   {
