@@ -349,6 +349,39 @@ function main() {
       );
     }
 
+    const productMeta = {
+      "/products/Battery-Operated-Digital-Flow-Meter/": { sku: "FLOWREADER-BAT", img: "/Floreader3.webp" },
+      "/products/Conductivity-TDS-Indicator-C181/": { sku: "C181", img: "/c181.webp" },
+      "/products/Digital-Flow-Controller-P282-PP/": { sku: "P282-PP", img: "/p282-PP.webp" },
+      "/products/Digital-Flow-Controller-P282-SS/": { sku: "P282-SS", img: "/p282-SS.webp" },
+      "/products/Digital-Flow-Indicator-P181-PP/": { sku: "P181-PP", img: "/p181.webp" },
+      "/products/Digital-Flow-Indicator-P181-SS/": { sku: "P181-SS", img: "/p181-SS.webp" },
+      "/products/Digital-Flow-Transmitter-P383-PP/": { sku: "P383-PP", img: "/p383-PP.webp" },
+      "/products/Digital-Flow-Transmitter-P383-SS/": { sku: "P383-SS", img: "/p383-SS.webp" },
+      "/products/Paddle-Wheel-Flow-Sensor-Polypropylene/": { sku: "P812-PP", img: "/P812-PP.webp" },
+      "/products/Paddle-Wheel-Flow-Sensor-Stainless-Steel-316/": { sku: "P812-SS", img: "/P812-SS.webp" },
+      "/products/pH-Indicator-P200/": { sku: "P200", img: "/p200.webp" },
+      "/products/pH-Transmitter-P300/": { sku: "P300", img: "/p300.webp" },
+    }[normalizedPath];
+
+    if (productMeta) {
+      const schema = {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        name: route.h1 || route.title,
+        description: route.description,
+        sku: productMeta.sku,
+        url,
+        image: `${BASE_URL}${productMeta.img}`,
+        brand: { "@type": "Brand", name: "Nuclus Control" },
+        manufacturer: { "@type": "Organization", name: "Nuclus Control" },
+      };
+      html = html.replace(
+        "</head>",
+        `<script type="application/ld+json">${JSON.stringify(schema)}</script></head>`
+      );
+    }
+
     const outDir = path.join(BUILD_DIR, normalizedPath.replace(/^\/+|\/+$/g, ""));
     fs.mkdirSync(outDir, { recursive: true });
     fs.writeFileSync(path.join(outDir, "index.html"), html, "utf8");

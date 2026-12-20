@@ -115,10 +115,22 @@ const P383_SS = () => {
       <Helmet>
         <title>{product.title} | Nuclus Control</title>
         <meta name="description" content={product.description} />
-        <link
-          rel="canonical"
-          href={`https://digitalflowmeter.net/products/${product.id}`}
-        />
+        <link rel="canonical" href="https://digitalflowmeter.net/products/Digital-Flow-Transmitter-P383-SS/" />
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Product",
+            name: product.title,
+            description: product.description,
+            sku: "P383-SS",
+            url: "https://digitalflowmeter.net/products/Digital-Flow-Transmitter-P383-SS/",
+            image: product.sliderImages && product.sliderImages[0]
+              ? `https://digitalflowmeter.net${product.sliderImages[0]}`
+              : "https://digitalflowmeter.net/logo-nc.webp",
+            brand: { "@type": "Brand", name: "Nuclus Control" },
+            manufacturer: { "@type": "Organization", name: "Nuclus Control" }
+          })}
+        </script>
       </Helmet>
       <header className="details-header">
         <h1 className="details-title">{product.title}</h1>
