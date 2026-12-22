@@ -140,6 +140,7 @@ const Blog3 = () => {
       <Helmet>
         <title>{hero.title} | Nuclus Control</title>
         <meta name="description" content={hero.description} />
+        <link rel="canonical" href="https://digitalflowmeter.net/blogs/how-battery-operated-flow-meters-improve-water-flow-measurement-in-industrial-plants/" />
       </Helmet>
       {/* Hero Section */}
       <header className="hero-section">
@@ -149,7 +150,7 @@ const Blog3 = () => {
             <p className="hero-description">{hero.description}</p>
           </div>
           <div className="hero-image">
-            <img src={hero.image} alt="Blog Hero" />
+            <img src={hero.image} alt={hero.title} />
           </div>
         </div>
       </header>

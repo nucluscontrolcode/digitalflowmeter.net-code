@@ -7,10 +7,22 @@ const Hero = () => {
   const domain = "https://digitalflowmeter.net";
   const images = useMemo(
     () => [
-      { src: `${domain}/heroimg1.webp`, alt: "Flow meter display" },
-      { src: `${domain}/heroimg2.webp`, alt: "Flow meter field mount" },
-      { src: `${domain}/heroimg3.webp`, alt: "Flow meter panel mount" },
-      { src: `${domain}/heroimg4.webp`, alt: "Battery Operated Flow Meter" },
+      {
+        src: `${domain}/heroimg1.webp`,
+        alt: "Nuclus Control digital flow meter with backlit LCD display",
+      },
+      {
+        src: `${domain}/heroimg2.webp`,
+        alt: "Nuclus DigiFlow field-mount digital flow meter installed on industrial pipeline",
+      },
+      {
+        src: `${domain}/heroimg3.webp`,
+        alt: "Nuclus DigiFlow panel-mount digital flow indicator for control cabinets",
+      },
+      {
+        src: `${domain}/heroimg4.webp`,
+        alt: "Nuclus FlowReader battery-operated digital flow meter for remote pipelines",
+      },
     ],
     []
   );
@@ -27,14 +39,10 @@ const Hero = () => {
   return (
     <>
       <Helmet>
-        <title>Nuclus Control | Digital Flow Meters for Industrial Use</title>
+        <title>Digital Flow Meters, Flow Sensors &amp; TDS/pH Controllers | Nuclus Control</title>
         <meta
           name="description"
-          content="Discover high-precision digital flow meters including battery operated, field mount, and panel mount options for accurate fluid management in industries."
-        />
-        <meta
-          name="keywords"
-          content="Digital Flow Meter, Flow Meter, Battery Operated Flow Meter, Panel Mount Flow Meter, Field Mount Flow Meter, Nuclus Control, Industrial Flow Meters"
+          content="Nuclus Control (Pune, est. 2009) manufactures industrial Digital Flow Meters, Paddle Wheel &amp; Electromagnetic Flow Sensors, and TDS/pH Controllers with battery, panel, and field mount options."
         />
         <meta name="author" content="Nuclus Control" />
         <meta name="robots" content="index, follow" />
@@ -85,7 +93,7 @@ const Hero = () => {
             measurement and efficient fluid management for industrial applications.
           </p>
 
-          <Link to="/products" className="cta-button">
+          <Link to="/products/" className="cta-button">
             View All Digital Flow Meters
           </Link>
 

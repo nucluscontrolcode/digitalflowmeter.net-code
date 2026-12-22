@@ -178,6 +178,7 @@ const Blog4 = () => {
       <Helmet>
         <title>{hero.title} | Nuclus Control</title>
         <meta name="description" content={hero.description} />
+        <link rel="canonical" href="https://digitalflowmeter.net/blogs/paddle-wheel-flowmeter-for-water-flow-measurement-supplier-in-pune/" />
       </Helmet>
       {/* Hero Section */}
       <header className="hero-section">
@@ -187,7 +188,7 @@ const Blog4 = () => {
             <p className="hero-description">{hero.description}</p>
           </div>
           <div className="hero-image">
-            <img src={hero.image} alt="Blog Hero" />
+            <img src={hero.image} alt={hero.title} />
           </div>
         </div>
       </header>

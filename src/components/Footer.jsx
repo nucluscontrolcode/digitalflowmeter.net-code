@@ -65,11 +65,21 @@ const Footer = () => {
             <ul className="products-list">
               {products.map((prod, index) => (
                 <li key={index}>
-                  <Link to={`/products/${productMapping[prod]}`}>
+                  <Link to={`/products/${productMapping[prod]}/`}>
                     {prod}
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link to="/blogs/">
+                  Flow Measurement Engineering Blog
+                </Link>
+              </li>
+              <li>
+                <Link to="/blogs/paddle-wheel-vs-electromagnetic-flow-meter/">
+                  Paddle Wheel vs. Electromagnetic Flow Meter Guide
+                </Link>
+              </li>
             </ul>
           </div>
         </div>

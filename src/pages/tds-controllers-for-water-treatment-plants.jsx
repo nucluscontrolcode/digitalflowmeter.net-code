@@ -128,6 +128,7 @@ const Blog1 = () => {
       <Helmet>
         <title>{hero.title} | NUCLUS CONTROL</title>
         <meta name="description" content={hero.description} />
+        <link rel="canonical" href="https://digitalflowmeter.net/blogs/tds-controllers-for-water-treatment-plants/" />
       </Helmet>
       {/* Hero Section */}
       <header className="hero-section">
@@ -137,7 +138,7 @@ const Blog1 = () => {
             <p className="hero-description">{hero.description}</p>
           </div>
           <div className="hero-image">
-            <img src={hero.image} alt="Blog Hero" />
+            <img src={hero.image} alt={hero.title} />
           </div>
         </div>
       </header>
@@ -208,7 +209,7 @@ const Blog1 = () => {
                 <Link to={sections.showcasing.product.link}>
                   <img
                     src={sections.showcasing.product.image}
-                    alt="TDS Meter"
+                    alt="Nuclus C181 Conductivity and TDS Controller for Water Treatment"
                   />
                   <p>{sections.showcasing.product.name}</p>
                 </Link>

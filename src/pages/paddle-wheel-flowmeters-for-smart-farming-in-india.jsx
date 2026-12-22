@@ -110,6 +110,7 @@ const Blog2 = () => {
       <Helmet>
         <title>{hero.title} | NUCLUS CONTROL</title>
         <meta name="description" content={hero.description} />
+        <link rel="canonical" href="https://digitalflowmeter.net/blogs/paddle-wheel-flowmeters-for-smart-farming-in-india/" />
       </Helmet>
       {/* Hero Section */}
       <header className="hero-section">
@@ -119,7 +120,7 @@ const Blog2 = () => {
             <p className="hero-description">{hero.description}</p>
           </div>
           <div className="hero-image">
-            <img src={hero.image} alt="Blog Hero" />
+            <img src={hero.image} alt={hero.title} />
           </div>
         </div>
       </header>
