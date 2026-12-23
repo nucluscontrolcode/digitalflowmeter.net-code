@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useMemo } from "react";
-import { Helmet } from "react-helmet";
-import { Link } from "react-router-dom";
-import "../styles/Hero.css";
+import { Helmet } from "../compat/head";
+import { Link } from "../compat/router";
 
 const Hero = () => {
   const domain = "https://digitalflowmeter.net";

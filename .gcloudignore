@@ -1,0 +1,17 @@
+.git/
+.gitignore
+.github/
+.vscode/
+.env*
+.next/
+src/
+public/
+node_modules/.cache/
+.cache/
+.turbo/
+coverage/
+*.map
+*.d.ts
+*.tsbuildinfo
+README.md
+wrangler.jsonc

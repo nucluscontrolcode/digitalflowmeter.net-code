@@ -1,6 +1,5 @@
 import React, { useState, useCallback, useMemo } from "react";
-import { Helmet } from "react-helmet";
-import "../styles/Contact.css";
+import { Helmet } from "../compat/head";
 
 const Contact = () => {
   const GOOGLE_FORM_URL =

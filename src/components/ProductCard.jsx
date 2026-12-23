@@ -1,7 +1,6 @@
 import React from "react";
-import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet";
-import "../styles/ProductCard.css";
+import { Link } from "../compat/router";
+import { Helmet } from "../compat/head";
 
 const ProductCard = ({ product }) => {
   return (

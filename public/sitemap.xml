@@ -107,4 +107,22 @@
     <priority>0.7</priority>
   </url>
 
+
+  <!-- Multi-Page Core Pages -->
+  <url>
+    <loc>https://digitalflowmeter.net/industries/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://digitalflowmeter.net/about/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://digitalflowmeter.net/contact/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+
 </urlset>

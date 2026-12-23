@@ -1,13 +1,13 @@
 import React, { useState, useEffect } from 'react';
-import { Helmet } from 'react-helmet';
+import { Helmet } from "../compat/head";
 import ProductList from '../components/ProductList';
-import '../styles/ProductPage.css';
 
-const ProductPage = () => {
-  const [data, setData] = useState(null);
+const ProductPage = ({ initialData = null }) => {
+  const [data, setData] = useState(initialData);
   const [filterCategory, setFilterCategory] = useState('all');
 
   useEffect(() => {
+    if (initialData) return;
     fetch('/data.json')
       .then(response => response.json())
       .then(json => setData(json))

@@ -1,7 +1,6 @@
 import React from 'react';
-import { Helmet } from 'react-helmet';
+import { Helmet } from "../compat/head";
 import ProductCard from './ProductCard';
-import '../styles/ProductList.css';
 
 const ProductList = ({ products, filterCategory, onFilter }) => {
   const categories = [

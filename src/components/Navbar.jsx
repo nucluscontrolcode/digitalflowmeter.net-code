@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useCallback } from "react";
-import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet";
-import "../styles/Navbar.css";
+import { Link } from "../compat/router";
+import { Helmet } from "../compat/head";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -57,21 +56,21 @@ const Navbar = () => {
           <Link to="/" onClick={handleNavLinkClick}>
             Home
           </Link>
-          <a href="/#industries-section" onClick={handleNavLinkClick}>
+          <Link to="/industries/" onClick={handleNavLinkClick}>
             Industries
-          </a>
-          <a href="/#about-section" onClick={handleNavLinkClick}>
+          </Link>
+          <Link to="/about/" onClick={handleNavLinkClick}>
             About
-          </a>
-          <Link to="/products" onClick={handleNavLinkClick}>
+          </Link>
+          <Link to="/products/" onClick={handleNavLinkClick}>
             Products
           </Link>
-          <Link to="/blogs" onClick={handleNavLinkClick}>
+          <Link to="/blogs/" onClick={handleNavLinkClick}>
             Blogs
           </Link>
-          <a href="/#contact" onClick={handleNavLinkClick}>
+          <Link to="/contact/" onClick={handleNavLinkClick}>
             Contact
-          </a>
+          </Link>
         </div>
         <div
           className="hamburger"

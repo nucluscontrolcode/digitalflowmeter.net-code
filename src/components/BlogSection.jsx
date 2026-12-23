@@ -1,8 +1,7 @@
 import React, { useState, useCallback, memo } from "react";
-import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet";
+import { Link } from "../compat/router";
+import { Helmet } from "../compat/head";
 import blogData from "../components/blogData.json";
-import "../styles/BlogSection.css";
 
 // Format date as YYYY-MM-DD
 const formatDate = (dateString) => {

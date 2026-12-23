@@ -1,6 +1,5 @@
 import React from "react";
-import { Helmet } from "react-helmet";
-import "../styles/About.css";
+import { Helmet } from "../compat/head";
 
 const domain = "https://digitalflowmeter.net";
 

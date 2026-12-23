@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+name: Deploy Next.js Static Site to GitHub Pages
 
 on:
   push:
@@ -26,15 +26,13 @@ jobs:
           node-version: "20"
           cache: "npm"
       - name: Install dependencies
-        run: npm ci --legacy-peer-deps
-      - name: Build
-        env:
-          CI: false
-        run: npm run build && cp build/index.html build/404.html
+        run: npm ci
+      - name: Build static export
+        run: npm run build
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./build
+          path: ./out
 
   deploy:
     environment:
