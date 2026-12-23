@@ -19,7 +19,7 @@ const ProductPage = ({ initialData = null }) => {
   };
 
   const pageTitle = filterCategory === "all"
-    ? "All Products | Nuclus Control"
+    ? "Industrial Digital Flow Meters, Sensors & Controllers | Nuclus Control"
     : `${filterCategory} Products | Nuclus Control`;
 
   const pageDescription = `Browse our ${filterCategory === "all" ? "entire" : filterCategory} product catalog, including precision instruments like flow meters, PH meters, and sensors designed by Nuclus Control.`;
@@ -30,9 +30,11 @@ const ProductPage = ({ initialData = null }) => {
         <title>{pageTitle}</title>
         <meta name="description" content={pageDescription} />
         <meta name="keywords" content="Nuclus Control, flow meters, sensors, PH meters, TDS meters, industrial products" />
+        <link rel="canonical" href="https://digitalflowmeter.net/products/" />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />
         <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://digitalflowmeter.net/products/" />
       </Helmet>
 
       {!data ? (

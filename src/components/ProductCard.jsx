@@ -1,28 +1,10 @@
 import React from "react";
 import { Link } from "../compat/router";
-import { Helmet } from "../compat/head";
 
 const ProductCard = ({ product }) => {
   return (
-    <>
-      <Helmet>
-        <title>{`${product.name} | Nuclus Control`}</title>
-        <meta
-          name="description"
-          content={`Explore details about ${product.name} by Nuclus Control. View specifications, features, and more.`}
-        />
-        <meta name="keywords" content={`${product.name}, Nuclus Control products`} />
-        <meta property="og:title" content={product.name} />
-        <meta
-          property="og:description"
-          content={`Explore high-quality instruments like ${product.name} from Nuclus Control.`}
-        />
-        <meta property="og:image" content={product.imageUrl} />
-        <meta property="og:type" content="product" />
-      </Helmet>
-
-      <div className="card">
-        <Link to={`/products/${product.id}`}>
+    <div className="card">
+      <Link to={`/products/${product.id}/`}>
           <img
             src={product.imageUrl}
             alt={product.name}
@@ -42,9 +24,8 @@ const ProductCard = ({ product }) => {
               ))}
             </div>
           )}
-        </div>
       </div>
-    </>
+    </div>
   );
 };
 

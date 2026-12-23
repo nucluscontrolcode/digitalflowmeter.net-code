@@ -1,7 +1,8 @@
 import React, { useState, useCallback, useMemo } from "react";
 import { Helmet } from "../compat/head";
 
-const Contact = () => {
+const Contact = ({ headingTag = "h2" }) => {
+  const Heading = headingTag;
   const GOOGLE_FORM_URL =
     "https://script.google.com/macros/s/AKfycbw1_Qmk9e4eGHacoXSO7Uo731gleKMFBgfP6o7UBpTNcWCCtOepC5xo5ckXza-dcGyP1g/exec";
 
@@ -123,7 +124,7 @@ const Contact = () => {
   return (
     <div id="contact" className="contact-form-container">
       <div className="contact-form-box">
-        <h2>Contact Us</h2>
+        <Heading>Contact Us</Heading>
         <div className="progress-bar">
           <div
             className="progress"

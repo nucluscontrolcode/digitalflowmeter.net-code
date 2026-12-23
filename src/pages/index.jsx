@@ -8,9 +8,9 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <Industries />
-      <About />
-      <Contact />
+      <Industries headingTag="h2" />
+      <About headingTag="h2" />
+      <Contact headingTag="h2" />
     </>
   );
 }

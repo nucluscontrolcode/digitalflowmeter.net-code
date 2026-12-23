@@ -87,6 +87,22 @@ export default function MyApp({ Component, pageProps }) {
     };
   }, []);
 
+  const pathname = (router.pathname || "").replace(/\/+$/, "");
+  let productBreadcrumbSchema = null;
+  if (pathname.startsWith("/products/") && pathname !== "/products") {
+    const slug = pathname.replace("/products/", "");
+    const readableName = slug.replace(/-/g, " ");
+    productBreadcrumbSchema = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://digitalflowmeter.net/" },
+        { "@type": "ListItem", position: 2, name: "Products", item: "https://digitalflowmeter.net/products/" },
+        { "@type": "ListItem", position: 3, name: readableName, item: `https://digitalflowmeter.net/products/${slug}/` },
+      ],
+    };
+  }
+
   return (
     <>
       <Head>
@@ -100,6 +116,14 @@ export default function MyApp({ Component, pageProps }) {
           name="keywords"
           content="Nuclus Control, Digital Flow Meter, Flow Measurement, Industrial Flow Meters, Flow Sensors"
         />
+        {productBreadcrumbSchema && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify(productBreadcrumbSchema),
+            }}
+          />
+        )}
       </Head>
       <Navbar />
       <main style={{ paddingTop: "100px" }}>

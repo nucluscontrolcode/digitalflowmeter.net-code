@@ -13,7 +13,7 @@ export default function ContactPage() {
         />
         <link rel="canonical" href="https://digitalflowmeter.net/contact/" />
       </Head>
-      <Contact />
+      <Contact headingTag="h1" />
     </>
   );
 }

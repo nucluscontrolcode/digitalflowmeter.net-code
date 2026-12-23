@@ -60,25 +60,15 @@ const Hero = () => {
 
         {/* JSON-LD Structured Data */}
         <script type="application/ld+json">
-          {JSON.stringify([
-            {
-              "@context": "https://schema.org",
-              "@type": "Organization",
-              name: "Nuclus Control",
-              url: domain,
-              logo: `${domain}/favicon.webp`,
-              sameAs: [],
-            },
-            {
-              "@context": "https://schema.org",
-              "@type": "WebPage",
-              name: "Nuclus Control | Digital Flow Meters",
-              url: domain,
-              description:
-                "High-precision digital flow meters by Nuclus Control including battery operated, panel mount, and field mount options for industrial applications.",
-              inLanguage: "en",
-            },
-          ])}
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            name: "Nuclus Control | Digital Flow Meters",
+            url: `${domain}/`,
+            description:
+              "High-precision digital flow meters by Nuclus Control including battery operated, panel mount, and field mount options for industrial applications.",
+            inLanguage: "en",
+          })}
         </script>
       </Helmet>
 

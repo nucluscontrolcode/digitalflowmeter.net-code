@@ -17,7 +17,8 @@ const statsData = [
   { value: "50k+", label: "Orders Completed" },
 ];
 
-const About = () => {
+const About = ({ headingTag = "h1" }) => {
+  const Heading = headingTag;
   return (
     <>
       <section
@@ -27,7 +28,7 @@ const About = () => {
       >
         <div className="about-container">
           <header className="about-header">
-            <h1 id="about-heading">Nuclus Control</h1>
+            <Heading id="about-heading">Nuclus Control</Heading>
             <p>Building excellence since 2009</p>
           </header>
 

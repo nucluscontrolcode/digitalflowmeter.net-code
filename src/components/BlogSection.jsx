@@ -48,7 +48,7 @@ const BlogSection = () => {
     "@context": "https://schema.org",
     "@type": "Blog",
     "name": "NUCLUS CONTROL Blog",
-    "url": "https://digitalflowmeter.net/blogs",
+    "url": "https://digitalflowmeter.net/blogs/",
     "description": "Read the latest updates and insights from our team at NUCLUS CONTROL.",
     "blogPost": blogData.slice(0, visiblePosts).map((post) => ({
       "@type": "BlogPosting",
@@ -56,14 +56,14 @@ const BlogSection = () => {
       "author": { "@type": "Person", "name": post.Author },
       "datePublished": formatDate(post.Date),
       "description": post.Excerpt,
-      "url": `https://digitalflowmeter.net/blogs/${post.ID}`
+      "url": `https://digitalflowmeter.net/blogs/${post.ID}/`
     }))
   };
 
   return (
     <>
       <Helmet>
-        <title>Blog - NUCLUS CONTROL</title>
+        <title>Flow Measurement &amp; Instrumentation Blog | Nuclus Control</title>
         <meta
           name="description"
           content="Read the latest updates and insights from our team at NUCLUS CONTROL."
@@ -72,10 +72,11 @@ const BlogSection = () => {
           name="keywords"
           content="blog, company updates, NUCLUS CONTROL, flow measurement, industrial insights"
         />
-        <meta property="og:title" content="Blog - NUCLUS CONTROL" />
+        <link rel="canonical" href="https://digitalflowmeter.net/blogs/" />
+        <meta property="og:title" content="Flow Measurement &amp; Instrumentation Blog | Nuclus Control" />
         <meta property="og:description" content="Insights from NUCLUS CONTROL team on products, technology, and industry trends." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://digitalflowmeter.net/blogs" />
+        <meta property="og:url" content="https://digitalflowmeter.net/blogs/" />
         <script type="application/ld+json">{JSON.stringify(blogSchema)}</script>
       </Helmet>
 

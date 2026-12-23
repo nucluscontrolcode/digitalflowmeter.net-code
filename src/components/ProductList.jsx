@@ -1,5 +1,4 @@
 import React from 'react';
-import { Helmet } from "../compat/head";
 import ProductCard from './ProductCard';
 
 const ProductList = ({ products, filterCategory, onFilter }) => {
@@ -16,24 +15,8 @@ const ProductList = ({ products, filterCategory, onFilter }) => {
     ? products
     : products.filter(p => p.category === filterCategory);
 
-  const pageTitle = filterCategory === "all"
-    ? "Our Product Range | Nuclus Control"
-    : `${filterCategory} | Nuclus Control`;
-
-  const pageDescription = `Explore our range of ${
-    filterCategory === "all" ? "products" : filterCategory
-  } designed and manufactured by Nuclus Control.`;
-
   return (
     <>
-      <Helmet>
-        <title>{pageTitle}</title>
-        <meta name="description" content={pageDescription} />
-        <meta name="keywords" content="Flow meters, sensors, PH meters, TDS, Nuclus Control products" />
-        <meta property="og:title" content={pageTitle} />
-        <meta property="og:description" content={pageDescription} />
-        <meta property="og:type" content="website" />
-      </Helmet>
 
       <div className="product-list">
         <header className="product-list-header">

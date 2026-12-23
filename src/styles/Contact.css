@@ -20,6 +20,7 @@
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
+.contact-form-box h1,
 .contact-form-box h2 {
   margin: 0 0 20px;
   font-size: 1.8em;

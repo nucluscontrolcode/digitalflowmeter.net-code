@@ -84,7 +84,8 @@ const cardData = [
   },
 ];
 
-const Industries = () => {
+const Industries = ({ headingTag = "h1" }) => {
+  const Heading = headingTag;
   // JSON-LD for ItemList of Industries
   const itemListSchema = {
     "@context": "https://schema.org",
@@ -110,9 +111,9 @@ const Industries = () => {
 
       {/* Section Header */}
       <header id="industries-overview">
-        <h1 id="industries-heading" itemProp="name">
+        <Heading id="industries-heading" itemProp="name">
           Industries We Serve
-        </h1>
+        </Heading>
         <p id="industries-description" itemProp="description">
           Discover the diverse range of industries we proudly serve, providing
           cutting-edge solutions tailored to enhance efficiency, productivity,

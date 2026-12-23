@@ -9,7 +9,8 @@
   margin-bottom: 40px;
 }
 
-.industries-section h1 {
+.industries-section h1,
+.industries-section #industries-heading {
   font-size: 2.5rem;
   color: #0d00ff;
   margin-bottom: 15px;
@@ -124,7 +125,8 @@
     padding: 15px;
   }
 
-  .industries-section h1 {
+  .industries-section h1,
+.industries-section #industries-heading {
     font-size: 2rem;
   }
 
