@@ -54,7 +54,7 @@ const articleSchema = {
   datePublished: "2026-12-23",
   dateModified: "2026-12-23",
   mainEntityOfPage: CANONICAL_URL,
-  image: "https://digitalflowmeter.net/water-treatment.webp",
+  image: "https://digitalflowmeter.net/images/blogs/ro-dm-paddle-wheel-diagram.webp",
 };
 
 const faqSchema = {
@@ -112,7 +112,7 @@ export default function PaddleWheelRoDmGuide() {
         <meta property="og:description" content="How to size and select PP vs SS316 paddle wheel flow meters for Reverse Osmosis and Demineralization plants." />
         <meta property="og:type" content="article" />
         <meta property="og:url" content={CANONICAL_URL} />
-        <meta property="og:image" content="https://digitalflowmeter.net/water-treatment.webp" />
+        <meta property="og:image" content="https://digitalflowmeter.net/images/blogs/ro-dm-paddle-wheel-diagram.webp" />
         <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
@@ -127,8 +127,8 @@ export default function PaddleWheelRoDmGuide() {
           </div>
           <div className="hero-image">
             <img
-              src="/water-treatment.webp"
-              alt="Industrial Reverse Osmosis and Water Treatment Plant using Nuclus Control Paddle Wheel Flow Meters"
+              src="/images/blogs/ro-dm-paddle-wheel-diagram.webp"
+              alt="Isometric engineering diagram of Nuclus DigiFlow P181-PP Paddle Wheel Flow Meter installed on an RO permeate pipeline with 10D upstream and 5D downstream straight pipe"
             />
           </div>
         </div>

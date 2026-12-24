@@ -67,7 +67,7 @@ const articleSchema = {
   datePublished: "2026-12-23",
   dateModified: "2026-12-23",
   mainEntityOfPage: CANONICAL_URL,
-  image: "https://digitalflowmeter.net/p282-SS.webp",
+  image: "https://digitalflowmeter.net/images/blogs/p282-batch-solenoid-wiring.webp",
 };
 
 const faqSchema = {
@@ -125,7 +125,7 @@ export default function P282BatchWiringGuide() {
         <meta property="og:description" content="Practical engineering guide for wiring and calibrating the Nuclus DigiFlow P282 Batch Controller with solenoid valves and dosing pumps." />
         <meta property="og:type" content="article" />
         <meta property="og:url" content={CANONICAL_URL} />
-        <meta property="og:image" content="https://digitalflowmeter.net/p282-SS.webp" />
+        <meta property="og:image" content="https://digitalflowmeter.net/images/blogs/p282-batch-solenoid-wiring.webp" />
         <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
@@ -140,8 +140,8 @@ export default function P282BatchWiringGuide() {
           </div>
           <div className="hero-image">
             <img
-              src="/p282-SS.webp"
-              alt="Nuclus DigiFlow P282-SS Digital Flow Batch Controller with SS316 Paddle Wheel Sensor"
+              src="/images/blogs/p282-batch-solenoid-wiring.webp"
+              alt="Isometric wiring diagram showing Nuclus DigiFlow P282 Batch Controller 5A Relay output wired to a downstream normally-closed solenoid shut-off valve"
             />
           </div>
         </div>

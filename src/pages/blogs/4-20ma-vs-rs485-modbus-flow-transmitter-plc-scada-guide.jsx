@@ -77,7 +77,7 @@ const articleSchema = {
   datePublished: "2026-12-23",
   dateModified: "2026-12-23",
   mainEntityOfPage: CANONICAL_URL,
-  image: "https://digitalflowmeter.net/images/blogs/nuclus-pipeline-telemetry.webp",
+  image: "https://digitalflowmeter.net/images/blogs/p383-4-20ma-vs-rs485-diagram.webp",
 };
 
 const faqSchema = {
@@ -135,7 +135,7 @@ export default function AnalogVsModbusTransmitterGuide() {
         <meta property="og:description" content="Which output should you specify for industrial flow transmitters? Compare 4-20mA analog loops vs RS485 MODBUS RTU for PLC, SCADA, and telemetry." />
         <meta property="og:type" content="article" />
         <meta property="og:url" content={CANONICAL_URL} />
-        <meta property="og:image" content="https://digitalflowmeter.net/images/blogs/nuclus-pipeline-telemetry.webp" />
+        <meta property="og:image" content="https://digitalflowmeter.net/images/blogs/p383-4-20ma-vs-rs485-diagram.webp" />
         <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
@@ -150,8 +150,8 @@ export default function AnalogVsModbusTransmitterGuide() {
           </div>
           <div className="hero-image">
             <img
-              src="/images/blogs/nuclus-pipeline-telemetry.webp"
-              alt="Nuclus Control Digital Flow Transmitter P383 connected to PLC, SCADA, and Telemetry Box via 4-20mA and RS485 MODBUS"
+              src="/images/blogs/p383-4-20ma-vs-rs485-diagram.webp"
+              alt="Isometric diagram of Nuclus DigiFlow P383 green screw terminal block splitting 4-20mA analog output to PLC/VFD and RS485 MODBUS multi-drop to SCADA dashboard"
             />
           </div>
         </div>
