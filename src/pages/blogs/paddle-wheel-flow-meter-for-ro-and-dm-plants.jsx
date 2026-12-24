@@ -161,6 +161,17 @@ export default function PaddleWheelRoDmGuide() {
 
           <section id="pp-vs-ss316" className="section">
             <h2>Polypropylene (PP) vs. SS316 Wetted Material</h2>
+            <figure style={{ margin: "18px 0", textAlign: "center" }}>
+              <img
+                src="/images/blogs/ro-pp-vs-ss316-cutaway.webp"
+                alt="Side-by-side cutaway comparing Nuclus P812-PP Polypropylene insertion paddle wheel sensor vs P812-SS316 Stainless Steel 316 sensor"
+                style={{ width: "100%", borderRadius: "10px", border: "1px solid #e2e8f0" }}
+                loading="lazy"
+              />
+              <figcaption style={{ fontSize: "0.9rem", color: "#475569", marginTop: "8px" }}>
+                Insertion-type Paddle Wheel cutaway: Polypropylene (PP) with blue union nut for RO/DM skids vs. SS316 flange collar for pharma &amp; high-pressure pipelines.
+              </figcaption>
+            </figure>
             <p>
               Choosing the wrong sensor body material causes premature corrosion or unnecessary cost. Use this quick rule:
             </p>

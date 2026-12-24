@@ -196,6 +196,17 @@ export default function P282BatchWiringGuide() {
 
           <section id="wiring-checklist" className="section">
             <h2>Solenoid Valve &amp; Relay Wiring Checklist</h2>
+            <figure style={{ margin: "18px 0", textAlign: "center" }}>
+              <img
+                src="/images/blogs/p282-rear-wiring-closeup.webp"
+                alt="Rear cable gland wiring diagram of Nuclus DigiFlow P282 showing Sensor Input, Relay 1 O/P to 230V AC solenoid valve, and Supply 230 VAC"
+                style={{ width: "100%", borderRadius: "10px", border: "1px solid #e2e8f0" }}
+                loading="lazy"
+              />
+              <figcaption style={{ fontSize: "0.9rem", color: "#475569", marginTop: "8px" }}>
+                Nuclus DigiFlow P282 rear cable glands: 12V DC sensor input, 5A potential-free Relay 1 output to solenoid valve, and 230V AC mains supply (relay only — no RS485/IoT).
+              </figcaption>
+            </figure>
             <ol>
               <li><strong>Controller Power Supply:</strong> Connect <strong>230V AC</strong> mains (with a 2A MCB or fuse protection) to the P282 power terminals.</li>
               <li><strong>Sensor Excitation (12V DC):</strong> Wire the 3-core shielded cable from the P812 sensor (+12V DC supply, Pulse Signal, Ground) directly to the P282 sensor input block. Route sensor cables away from high-current VFD or motor power lines.</li>

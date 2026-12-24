@@ -22,9 +22,9 @@ const faqsData = [
       "Both 4–20 mA current loops and shielded twisted-pair RS485 cables reliably cover up to 1,000–1,200 meters in noisy plant environments when properly grounded and routed away from VFD power cables.",
   },
   {
-    question: "4. Does Nuclus DigiFlow P383 support both 4–20 mA and RS485 MODBUS?",
+    question: "4. Does Nuclus DigiFlow P383 come with both 4–20 mA and RS485 MODBUS at the same time?",
     answer:
-      "Yes. Nuclus Control's DigiFlow P383-SS and P383-PP Digital Flow Transmitters are engineered for industrial PLC, SCADA, and telemetry integration with isolated 4–20 mA output and RS485 MODBUS RTU options.",
+      "The DigiFlow P383 is ordered with either a 4–20 mA analog output option OR an RS485 MODBUS RTU output option depending on your PLC/SCADA architecture—so specifying the right signal type up front ensures seamless plug-and-play commissioning.",
   },
   {
     question: "5. When should I still choose 4–20 mA over RS485?",
@@ -172,9 +172,12 @@ export default function AnalogVsModbusTransmitterGuide() {
         <main className="content">
           <section id="quick-answer" className="section">
             <h2>Quick Selection Rule</h2>
+            <p>
+              <strong>Important for ordering:</strong> The <strong>Nuclus DigiFlow P383</strong> transmitter is configured with <strong>either a 4–20 mA analog output OR an RS485 MODBUS RTU output</strong>. Choose the right option for your plant before ordering:
+            </p>
             <ul>
-              <li><strong>Pick 4–20 mA</strong> if you are connecting 1–2 transmitters to existing PLC analog inputs, driving a VFD PID control loop, or feeding a simple panel indicator.</li>
-              <li><strong>Pick RS485 MODBUS RTU</strong> if you have 3+ flow meters across a plant, need exact drift-free cumulative totalizer values in SCADA/BMS, or are connecting to a CGWA/CPCB cloud telemetry gateway.</li>
+              <li><strong>Order the 4–20 mA variant</strong> if you are connecting 1–2 transmitters to existing PLC analog inputs, driving a VFD PID control loop, or feeding a simple panel indicator.</li>
+              <li><strong>Order the RS485 MODBUS RTU variant</strong> if you have 3+ flow meters across a plant, need exact drift-free cumulative totalizer values in SCADA/BMS, or are connecting to a CGWA/CPCB cloud telemetry gateway.</li>
             </ul>
           </section>
 
@@ -228,6 +231,17 @@ export default function AnalogVsModbusTransmitterGuide() {
 
           <section id="plc-wiring" className="section">
             <h2>How to Connect Nuclus P383 to a PLC Using MODBUS RS485</h2>
+            <figure style={{ margin: "18px 0", textAlign: "center" }}>
+              <img
+                src="/images/blogs/p383-rear-terminals-closeup.webp"
+                alt="Rear panel green screw terminal block diagram of Nuclus DigiFlow P383 showing Sensor 1, 4-20 mA, RS485 Serial Out, Relay 1, and 230 VAC terminals"
+                style={{ width: "100%", borderRadius: "10px", border: "1px solid #e2e8f0" }}
+                loading="lazy"
+              />
+              <figcaption style={{ fontSize: "0.9rem", color: "#475569", marginTop: "8px" }}>
+                Nuclus DigiFlow P383 rear panel screw terminal layout (ordered with either the 4–20 mA analog loop output or RS485 MODBUS RTU serial output).
+              </figcaption>
+            </figure>
             <ol>
               <li>Use <strong>2-core shielded twisted-pair cable</strong> (e.g., 22 AWG RS485 cable) and connect <code>A (+)</code> to <code>A (+)</code> and <code>B (-)</code> to <code>B (-)</code> in a daisy chain (avoid star topology).</li>
               <li>Assign a <strong>unique Slave ID</strong> (1, 2, 3...) to each transmitter on the bus and match Baud Rate (typically 9600 bps), Parity, and Stop Bits with your PLC master.</li>
@@ -242,13 +256,13 @@ export default function AnalogVsModbusTransmitterGuide() {
               <div style={{ border: "1px solid #e2e8f0", borderRadius: "10px", padding: "16px", background: "#fff" }}>
                 <img src="/p383-SS.webp" alt="DigiFlow P383-SS 4-20mA and RS485 Flow Transmitter" style={{ width: "100%", height: "160px", objectFit: "contain", marginBottom: "10px" }} />
                 <h3 style={{ fontSize: "1.05rem", marginBottom: "6px" }}>DigiFlow P383-SS</h3>
-                <p style={{ fontSize: "0.9rem" }}>SS316 digital flow transmitter with 4–20 mA &amp; RS485 MODBUS for pharma, utilities &amp; SCADA.</p>
+                <p style={{ fontSize: "0.9rem" }}>SS316 digital flow transmitter available with either 4–20 mA or RS485 MODBUS output for pharma, utilities &amp; SCADA.</p>
                 <Link to="/products/Digital-Flow-Transmitter-P383-SS/" style={{ fontWeight: 600 }}>View Specs →</Link>
               </div>
               <div style={{ border: "1px solid #e2e8f0", borderRadius: "10px", padding: "16px", background: "#fff" }}>
                 <img src="/p383-PP.webp" alt="DigiFlow P383-PP Polypropylene Flow Transmitter" style={{ width: "100%", height: "160px", objectFit: "contain", marginBottom: "10px" }} />
                 <h3 style={{ fontSize: "1.05rem", marginBottom: "6px" }}>DigiFlow P383-PP</h3>
-                <p style={{ fontSize: "0.9rem" }}>Polypropylene flow transmitter with 4–20 mA / RS485 output for RO skids &amp; chemical lines.</p>
+                <p style={{ fontSize: "0.9rem" }}>Polypropylene flow transmitter available with either 4–20 mA or RS485 MODBUS output for RO skids &amp; chemical lines.</p>
                 <Link to="/products/Digital-Flow-Transmitter-P383-PP/" style={{ fontWeight: 600 }}>View Specs →</Link>
               </div>
               <div style={{ border: "1px solid #e2e8f0", borderRadius: "10px", padding: "16px", background: "#fff" }}>
