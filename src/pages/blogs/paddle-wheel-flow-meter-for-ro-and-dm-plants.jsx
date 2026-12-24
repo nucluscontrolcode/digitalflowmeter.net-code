@@ -24,7 +24,7 @@ const faqsData = [
   {
     question: "4. How much straight pipe length is needed before and after the flow sensor on an RO skid?",
     answer:
-      "Maintain at least 10D straight pipe upstream and 5D downstream (where D is pipe internal diameter) away from elbows, pressure-regulating valves, and booster pumps so the velocity profile stays laminar and repeatable.",
+      "Maintain at least 5D straight pipe upstream (inlet) and 5D downstream (outlet) of the same constant pipe diameter (where D is pipe internal diameter) away from elbows, pressure-regulating valves, and booster pumps so the velocity profile stays laminar and repeatable.",
   },
   {
     question: "5. Can I automate RO permeate dump valves or antiscalant dosing with Nuclus instruments?",
@@ -226,7 +226,7 @@ export default function PaddleWheelRoDmGuide() {
             <h2>Straight Pipe &amp; K-Factor Calibration Checklist</h2>
             <ul>
               <li><strong>Full Pipe Condition:</strong> Always install the sensor on a full horizontal pipe (or upward vertical flow) so air pockets never spin the rotor dry.</li>
-              <li><strong>10D Upstream / 5D Downstream:</strong> Keep 10 pipe diameters of straight run before the sensor and 5 diameters after it.</li>
+              <li><strong>5D Inlet / 5D Outlet Straight Pipe:</strong> Keep 5 pipe diameters of constant-size straight run before the sensor (inlet) and 5 diameters after it (outlet).</li>
               <li><strong>Verify Scale Factor (K-Factor):</strong> Nuclus DigiFlow instruments allow programmable scale factor entry (<code>00.1000000</code>) to fine-tune calibration against a volumetric tank test on site.</li>
             </ul>
             <p>

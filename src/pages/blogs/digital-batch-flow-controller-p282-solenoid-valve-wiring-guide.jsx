@@ -226,7 +226,7 @@ export default function P282BatchWiringGuide() {
               Follow this exact order in the direction of flow for accurate batch repeatability:
             </p>
             <p style={{ padding: "14px", background: "#f8fafc", border: "1px solid #cbd5e1", borderRadius: "8px", fontWeight: 600, textAlign: "center" }}>
-              Pump → Strainer / Filter → 10D Straight Pipe → P812 Flow Sensor → 5D Straight Pipe → Normally-Closed Solenoid Valve → Discharge Tank
+              Pump → Strainer / Filter → 5D Straight Pipe (Inlet) → P812 Flow Sensor → 5D Straight Pipe (Outlet) → Normally-Closed Solenoid Valve → Discharge Tank
             </p>
             <ul>
               <li>Always keep the solenoid valve <strong>downstream</strong> of the sensor so the pipe around the paddle wheel stays completely full even when the valve is closed.</li>
