@@ -1,5 +1,29 @@
 [
   {
+    "ID": "paddle-wheel-flow-meter-for-ro-and-dm-plants",
+    "Author": "Nuclus Team",
+    "Date": "2026-12-23",
+    "Tags": "RO Plant, DM Water, Paddle Wheel Flow Meter, PP vs SS316",
+    "Title": "Paddle Wheel Flow Meter for RO & DM Plants: Sizing & Material Guide",
+    "Excerpt": "Complete engineering guide to selecting the right Paddle Wheel Flow Meter for RO and DM systems—PP vs SS316 wetted parts, 15 NB–100 NB sizing chart, and K-factor calibration."
+  },
+  {
+    "ID": "digital-batch-flow-controller-p282-solenoid-valve-wiring-guide",
+    "Author": "Nuclus Team",
+    "Date": "2026-12-23",
+    "Tags": "Digital Flow Controller, P282, Batching, Solenoid Valve",
+    "Title": "Digital Batch Flow Controller Setup: P282 + Solenoid Valve Wiring Guide",
+    "Excerpt": "Step-by-step wiring and calibration guide for the Nuclus DigiFlow P282 Batch Controller with a 5A relay, solenoid shut-off valve, and P812 flow sensor."
+  },
+  {
+    "ID": "4-20ma-vs-rs485-modbus-flow-transmitter-plc-scada-guide",
+    "Author": "Nuclus Team",
+    "Date": "2026-12-23",
+    "Tags": "4-20mA, RS485 MODBUS, Flow Transmitter, PLC, SCADA",
+    "Title": "4–20 mA vs. RS485 MODBUS Flow Transmitters for PLC & SCADA",
+    "Excerpt": "Compare 4-20mA analog loops vs RS485 MODBUS RTU on Nuclus DigiFlow P383 transmitters for PLC, SCADA, and CGWA/CPCB cloud telemetry."
+  },
+  {
     "ID": "paddle-wheel-vs-electromagnetic-flow-meter",
     "Author": "Nuclus Team",
     "Date": "2026-12-16",

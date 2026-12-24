@@ -29,7 +29,7 @@ const BlogCard = memo(({ post }) => {
         </div>
         <h3 className="blog-title" itemProp="headline">{post.Title}</h3>
         <p className="excerpt" itemProp="description">{post.Excerpt}</p>
-        <Link to={`/blogs/${post.ID}`} className="read-more" itemProp="url">
+        <Link to={`/blogs/${post.ID}/`} className="read-more" itemProp="url">
           Read this post
         </Link>
       </div>
@@ -38,7 +38,7 @@ const BlogCard = memo(({ post }) => {
 });
 
 const BlogSection = () => {
-  const [visiblePosts, setVisiblePosts] = useState(4);
+  const [visiblePosts, setVisiblePosts] = useState(blogData.length);
 
   const handleLoadMore = useCallback(() => {
     setVisiblePosts(blogData.length);
