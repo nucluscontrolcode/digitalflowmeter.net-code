@@ -10,31 +10,31 @@ const faqsData = [
     question:
       "1. Can a paddle wheel flow meter measure dirty water or chemical slurry?",
     answer:
-      "No. Paddle wheel sensors rely on a spinning rotor inside the pipe. Suspended solids, fibers, or heavy scaling can jam or wear the rotor. For wastewater, ETP/STP effluent, or slurry, choose a full-bore Electromagnetic Flow Meter (like the Nuclus EM-500).",
+      "No. Paddle wheel sensors rely on a spinning rotor inside the pipe. Suspended solids, fibers, or heavy scaling will jam or wear the rotor. For wastewater, ETP/STP effluent, or slurry, go with a full-bore Electromagnetic Flow Meter (like the Nuclus EM-500).",
   },
   {
     question:
       "2. Does an electromagnetic flow meter work on DM water, RO permeate, or oil/fuel?",
     answer:
-      "Electromagnetic flow meters require conductive liquids (typically > 5 µS/cm). Ultra-pure DM water, distilled water, diesel, and oils are non-conductive—so for clean non-conductive fluids or DM water, a Paddle Wheel Flow Meter (P181/P282/P383) or dedicated fuel meter is the right choice.",
+      "No—electromagnetic flow meters need conductive liquids (typically above 5 µS/cm). Ultra-pure DM water, distilled water, diesel, and oils do not carry enough conductivity, so a Paddle Wheel Flow Meter (P181/P282/P383) or dedicated fuel meter is the better fit for clean, low-conductivity lines.",
   },
   {
     question:
-      "3. What is the price difference between a Paddle Wheel and an Electromagnetic Flow Meter in India?",
+      "3. How do Paddle Wheel and Electromagnetic Flow Meter costs compare in India?",
     answer:
-      "In India, industrial Paddle Wheel Flow Meters (indicator/controller + SS316 or PP sensor) typically cost significantly less—often 40% to 60% lower than flanged Electromagnetic Flow Meters—making them ideal for RO skids, cooling water, and multi-line monitoring.",
+      "Industrial Paddle Wheel Flow Meters (indicator/controller plus SS316 or PP sensor) generally cost substantially less than flanged Electromagnetic Flow Meters, which is why most RO skid builders and utility teams use them across multi-line clean water headers.",
   },
   {
     question:
       "4. Can I connect Nuclus flow meters to my PLC or SCADA via MODBUS?",
     answer:
-      "Yes. Nuclus Control transmitters (such as the P383 series) and our Telemetry Box support RS485 MODBUS RTU and 4–20 mA output for seamless integration with plant PLC, SCADA, and cloud dashboards.",
+      "Yes. The DigiFlow P383 transmitter can be ordered with either 4–20 mA analog output or RS485 MODBUS RTU (not both simultaneously), so you can connect directly to your plant PLC, SCADA, or Nuclus Telemetry Box.",
   },
   {
     question:
       "5. How much straight pipe length is needed before and after installation?",
     answer:
-      "Paddle wheel flow sensors typically require 10D upstream and 5D downstream straight pipe (where D is pipe diameter) for stable velocity profile. Electromagnetic flow meters typically require 5D upstream and 2D downstream.",
+      "For paddle wheel sensors, keep at least 5D straight pipe on both the inlet and outlet (constant pipe diameter, where D is internal pipe diameter) so the flow profile stays steady. Electromagnetic flow meters typically need 5D upstream and 2D downstream.",
   },
 ];
 
@@ -44,7 +44,7 @@ const articleSchema = {
   headline:
     "Paddle Wheel vs. Electromagnetic Flow Meter: Which One Fits Your Plant?",
   description:
-    "Engineering comparison of Paddle Wheel vs. Electromagnetic (Mag) flow meters for Indian industrial plants—covering fluid type, accuracy, pressure drop, cost, and MODBUS integration.",
+    "Practical engineering comparison of Paddle Wheel vs. Electromagnetic (Mag) flow meters for Indian industrial plants—covering fluid type, accuracy, pressure drop, cost, and MODBUS integration.",
   author: {
     "@type": "Organization",
     name: "Nuclus Control",
@@ -56,10 +56,10 @@ const articleSchema = {
     url: "https://digitalflowmeter.net",
   },
   datePublished: "2026-12-16",
-  dateModified: "2026-12-16",
+  dateModified: "2026-12-28",
   mainEntityOfPage: CANONICAL_URL,
   image:
-    "https://digitalflowmeter.net/images/blogs/paddle-vs-em-flow-meter.jpg",
+    "https://digitalflowmeter.net/images/blogs/paddle-vs-em-flow-meter.webp",
 };
 
 const faqSchema = {
@@ -120,7 +120,7 @@ const comparisonRows = [
   },
   {
     factor: "Straight Pipe Requirement",
-    paddle: "10D upstream / 5D downstream",
+    paddle: "5D inlet / 5D outlet (constant pipe diameter)",
     em: "5D upstream / 2D downstream",
   },
   {
@@ -130,8 +130,8 @@ const comparisonRows = [
   },
   {
     factor: "Cost Effectiveness",
-    paddle: "High — 40%–60% lower cost, ideal for multi-line skids",
-    em: "Higher upfront capex; best for critical & dirty process lines",
+    paddle: "High — substantially lower upfront cost, suited to multi-line skids",
+    em: "Higher upfront cost; best for critical & dirty process lines",
   },
 ];
 

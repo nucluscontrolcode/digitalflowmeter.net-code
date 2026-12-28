@@ -9,12 +9,12 @@ const faqsData = [
   {
     question: "1. Why use a Paddle Wheel Flow Meter instead of an Electromagnetic Flow Meter in RO & DM plants?",
     answer:
-      "Ultra-pure DM water and low-TDS RO permeate often have electrical conductivity below 5 µS/cm, where electromagnetic flow meters cannot measure reliably. Paddle wheel sensors (like Nuclus P812-PP) measure fluid velocity mechanically via a Hall-effect rotor and work accurately regardless of conductivity, at 40%–60% lower cost.",
+      "Ultra-pure DM water and low-TDS RO permeate frequently sit below 5 µS/cm conductivity, where electromagnetic flow meters cannot read reliably. Paddle wheel sensors (like the Nuclus P812-PP) track velocity mechanically with a Hall-effect rotor, so they work accurately regardless of conductivity—at a significantly lower upfront cost.",
   },
   {
     question: "2. Should I choose Polypropylene (PP) or SS316 wetted parts for an RO plant?",
     answer:
-      "For standard RO feed, permeate, reject, and DM water lines (0 to 50°C), Polypropylene (PP) sensors like P812-PP / P181-PP / P282-PP are preferred because PP is 100% immune to corrosion from antiscalants, chlorine, and low-pH permeate. Choose SS316 (P181-SS / P282-SS) for pharma Purified Water (PW) loops, Tri-Clover sanitary lines, or higher-pressure metallic headers.",
+      "For standard RO feed, permeate, reject, and DM water lines (0 to 50°C), Polypropylene (PP) sensors—P812-PP, P181-PP, or P282-PP—are the usual choice because PP resists antiscalants, chlorine, and low-pH permeate. Move up to SS316 (P181-SS / P282-SS) for pharma Purified Water (PW) loops, Tri-Clover sanitary lines, or higher-pressure metallic headers.",
   },
   {
     question: "3. What pipe sizes are supported for RO skid paddle wheel flow meters?",
@@ -24,12 +24,12 @@ const faqsData = [
   {
     question: "4. How much straight pipe length is needed before and after the flow sensor on an RO skid?",
     answer:
-      "Maintain at least 5D straight pipe upstream (inlet) and 5D downstream (outlet) of the same constant pipe diameter (where D is pipe internal diameter) away from elbows, pressure-regulating valves, and booster pumps so the velocity profile stays laminar and repeatable.",
+      "Leave at least 5D of constant-diameter straight pipe on the inlet and 5D on the outlet (where D is internal pipe diameter), away from elbows, pressure-regulating valves, and booster pumps so the velocity profile settles evenly.",
   },
   {
     question: "5. Can I automate RO permeate dump valves or antiscalant dosing with Nuclus instruments?",
     answer:
-      "Yes. Pair the DigiFlow P282-PP Digital Flow Controller (built-in 5A relay) for flow-based batching/dosing, and the Conductivity/TDS Indicator C181 for automated high-TDS alarm and dump-valve control.",
+      "Yes. Use the DigiFlow P282-PP Digital Flow Controller (5A potential-free relay) for flow-based batching or dosing, and pair it with the Conductivity/TDS Indicator C181 for high-TDS alarms and dump-valve diversion.",
   },
 ];
 
@@ -48,11 +48,11 @@ const articleSchema = {
   "@type": "Article",
   headline: "Paddle Wheel Flow Meter for RO & DM Plants: Sizing & Material Guide",
   description:
-    "Engineering guide to selecting the right Paddle Wheel Flow Meter for RO and DM water plants—covering PP vs SS316 wetted parts, 15 NB–100 NB sizing chart, K-factor, and TDS integration.",
+    "Practical engineering guide to choosing Paddle Wheel Flow Meters for RO and DM water plants—covering PP vs SS316 wetted parts, 15 NB–100 NB sizing chart, K-factor, and TDS integration.",
   author: { "@type": "Organization", name: "Nuclus Control", url: "https://digitalflowmeter.net/" },
   publisher: { "@type": "Organization", name: "Nuclus Control", url: "https://digitalflowmeter.net/" },
   datePublished: "2026-12-23",
-  dateModified: "2026-12-23",
+  dateModified: "2026-12-28",
   mainEntityOfPage: CANONICAL_URL,
   image: "https://digitalflowmeter.net/images/blogs/ro-dm-paddle-wheel-diagram.webp",
 };
@@ -86,7 +86,7 @@ const FAQItem = ({ question, answer }) => {
 
 export default function PaddleWheelRoDmGuide() {
   const toc = [
-    { id: "why-paddle-wheel", text: "Why Paddle Wheel Meters Dominate RO & DM Skids" },
+    { id: "why-paddle-wheel", text: "Why Paddle Wheel Meters Work Best on RO & DM Skids" },
     { id: "pp-vs-ss316", text: "Polypropylene (PP) vs. SS316 Wetted Material" },
     { id: "sizing-chart", text: "RO Pipe Sizing & Flow Range Chart (15 NB – 100 NB)" },
     { id: "where-to-install", text: "Where to Mount Flow Meters on an RO Plant" },
@@ -122,13 +122,13 @@ export default function PaddleWheelRoDmGuide() {
           <div className="hero-text">
             <h1>Paddle Wheel Flow Meter for RO &amp; DM Plants: Sizing &amp; Material Guide</h1>
             <p className="hero-description">
-              Selecting the right paddle wheel flow meter for RO systems directly impacts membrane recovery tracking, chemical dosing accuracy, and plant uptime. Here is the exact sizing and material guide used across 5,000+ Nuclus Control installations in India.
+              Getting the right paddle wheel flow meter on an RO skid comes down to two things: sizing for your real operating flow and matching the wetted material to your water chemistry. Here is the straightforward guide Nuclus Control engineers use when specifying RO and DM assemblies across India.
             </p>
           </div>
           <div className="hero-image">
             <img
               src="/images/blogs/ro-dm-paddle-wheel-diagram.webp"
-              alt="Isometric engineering diagram of Nuclus DigiFlow P181-PP Paddle Wheel Flow Meter installed on an RO permeate pipeline with 10D upstream and 5D downstream straight pipe"
+              alt="Isometric engineering diagram of Nuclus DigiFlow P181-PP Paddle Wheel Flow Meter installed on an RO permeate pipeline with 5D inlet and 5D outlet straight pipe"
             />
           </div>
         </div>
@@ -148,14 +148,14 @@ export default function PaddleWheelRoDmGuide() {
 
         <main className="content">
           <section id="why-paddle-wheel" className="section">
-            <h2>Why Paddle Wheel Meters Dominate RO &amp; DM Skids</h2>
+            <h2>Why Paddle Wheel Meters Work Best on RO &amp; DM Skids</h2>
             <p>
-              In Reverse Osmosis (RO) and Demineralization (DM) plants, operators need continuous monitoring of <strong>permeate output</strong>, <strong>reject flow</strong>, and <strong>recovery ratio</strong>. While mechanical rotameters give only a rough visual float reading, digital paddle wheel flow meters provide an exact backlit LCD rate + cumulative totalizer, relay batching, and PLC/SCADA output.
+              On a Reverse Osmosis (RO) or Demineralization (DM) skid, operators watch three numbers continuously: <strong>permeate output</strong>, <strong>reject flow</strong>, and <strong>recovery ratio</strong>. Mechanical rotameters only give a rough eyeball reading on a tube. A digital paddle wheel flow meter puts a clear backlit LCD rate and cumulative totalizer on the line, with options for relay batching or PLC/SCADA signals.
             </p>
             <ul>
-              <li><strong>Works on Ultra-Pure DM Water:</strong> Unlike electromagnetic flow meters (which fail when conductivity drops below 5 µS/cm), a <Link to="/products/Paddle-Wheel-Flow-Sensor-Polypropylene/">Polypropylene Paddle Wheel Sensor (P812-PP)</Link> reads accurately even at 0.1 µS/cm.</li>
-              <li><strong>Compact Skid Footprint:</strong> Insertion T-fittings fit tightly on UPVC/CPVC RO skids without heavy flanged spools.</li>
-              <li><strong>40%–60% Lower Capex:</strong> Ideal when every RO train needs 2 to 4 meters (feed, permeate, reject, and flushing lines).</li>
+              <li><strong>Works on Ultra-Pure DM Water:</strong> Electromagnetic flow meters stop reading reliably when conductivity falls below 5 µS/cm. A <Link to="/products/Paddle-Wheel-Flow-Sensor-Polypropylene/">Polypropylene Paddle Wheel Sensor (P812-PP)</Link> reads mechanically regardless of conductivity, even at 0.1 µS/cm.</li>
+              <li><strong>Fits Tight Skid Layouts:</strong> Compact insertion T-fittings drop onto UPVC/CPVC RO headers without heavy flanged spools.</li>
+              <li><strong>Lower Multi-Line Cost:</strong> Practical when each RO train needs 2 to 4 meters across feed, permeate, reject, and flushing lines.</li>
             </ul>
           </section>
 

@@ -8,14 +8,14 @@ const content = {
     title:
       "How TDS Controllers Help in Maintaining Water Quality in Treatment Plants",
     description:
-      "Looking for reliable TDS controllers for water treatment plants? We provide top-quality industrial TDS meters in Pune, Maharashtra, India. Contact us today!",
+      "A practical look at how Total Dissolved Solids (TDS) monitoring protects RO membranes, boilers, and drinking-water lines—and where a dedicated TDS controller fits in your treatment skid.",
     image: "/distilationplantblog.webp",
   },
   toc: [
     { id: "introduction", text: "Introduction to TDS Controllers" },
     { id: "why-tds", text: "Why is TDS Control Important?" },
     { id: "factors", text: "Factors Affecting TDS Levels in Water" },
-    { id: "showcasing", text: "Showcasing Our Top-Quality TDS Meters" },
+    { id: "showcasing", text: "Recommended TDS Instrument" },
     { id: "benefits", text: "Benefits of Using TDS Controllers" },
     { id: "faqs", text: "Frequently Asked Questions (FAQs)" },
     { id: "conclusion", text: "Conclusion" },
@@ -24,47 +24,47 @@ const content = {
     introduction: {
       title: "Introduction to TDS Controllers in Water Treatment",
       paragraphs: [
-        "Total Dissolved Solids (TDS) represent the amount of inorganic and organic substances dissolved in water, including minerals, salts, and metals. Controlling TDS levels is crucial for ensuring safe and high-quality water in treatment plants.",
-        "A TDS controller is a specialized device that monitors and regulates TDS levels, ensuring that water remains safe for drinking, industrial, and wastewater applications.",
+        "Total Dissolved Solids (TDS) measure the combined concentration of dissolved minerals, salts, and inorganic ions in water. When TDS drifts up unchecked, operators usually notice the consequences quickly—scaled boiler tubes, fouled heat exchangers, off-taste drinking water, or RO membranes losing rejection efficiency.",
+        "A dedicated TDS controller watches that number continuously instead of waiting for a once-a-shift handheld test. Paired with an inline conductivity cell, it alerts operators—or triggers a dump/diversion valve—the moment water quality moves outside your acceptable window.",
       ],
     },
     "why-tds": {
       title: "Why is TDS Control Important?",
       list: [
-        "Ensuring Safe Drinking Water: Excessive TDS can cause contamination, bad taste, and health risks. A TDS controller helps maintain water quality within safe limits.",
-        "Preventing Scale and Corrosion: High TDS levels lead to mineral buildup in pipes, boilers, and industrial equipment, reducing efficiency and increasing maintenance costs.",
-        "Improving RO System Performance: A TDS controller ensures that reverse osmosis (RO) systems work efficiently by monitoring and regulating dissolved solids.",
-        "Compliance with Water Quality Standards: Water treatment plants must meet BIS, ISO, and WHO standards for water safety, and TDS controllers help ensure compliance.",
+        "Consistent Drinking Water Quality: Elevated TDS affects taste and can signal breakthrough or raw-water mixing. Continuous tracking keeps potable supply within safe limits.",
+        "Less Scaling and Corrosion: Dissolved salts deposit on pipe walls, boiler drums, and cooling coils, forcing frequent descaling and reducing thermal efficiency.",
+        "Protecting RO Membranes: Watching feed and permeate TDS side by side is one of the fastest ways to spot early membrane scaling, O-ring leaks, or aging elements.",
+        "Audit-Ready Standards: Plants operating under BIS, ISO, or WHO drinking-water benchmarks need dependable, logged readings rather than occasional spot checks.",
       ],
     },
     factors: {
       title: "Factors Affecting TDS Levels in Water",
       list: [
-        "Source of Water: The TDS level varies based on the source—groundwater has higher TDS due to dissolved minerals, while rainwater has lower TDS.",
-        "Industrial and Agricultural Runoff: Factories and farms contribute to increased TDS levels through chemical discharges, fertilizers, and wastewater disposal.",
-        "Water Treatment Processes: Filtration systems like RO, distillation, and ion exchange impact TDS levels by removing or adding dissolved solids.",
-        "Seasonal Changes: During the monsoon season, TDS levels may fluctuate due to increased surface runoff and mixing of different water sources.",
+        "Feed Water Source: Borewell and groundwater typically carry higher dissolved mineral loads than rainwater or surface sources.",
+        "Upstream Discharge: Industrial effluent, agricultural runoff, and seasonal chemical loads can raise raw-water TDS without warning.",
+        "Treatment Stage: RO, demineralization, distillation, and ion exchange all shift TDS sharply—monitoring before and after each stage confirms the skid is doing its job.",
+        "Seasonal Shifts: Monsoon runoff and summer evaporation often cause noticeable swings in intake conductivity across the year.",
       ],
     },
     showcasing: {
-      title: "Showcasing Our Top-Quality TDS Meters",
+      title: "Nuclus Conductivity / TDS Indicator C181",
       description:
-        "We offer high-quality TDS controllers in Pune, Maharashtra, India, designed for precision and durability.",
+        "Built for RO skids, DM lines, and industrial water treatment panels, the C181 gives clear live readings with selectable cell constants (0.01 / 0.10 / 1.00).",
       product: {
         image: "/c181.webp",
-        name: "TDS Meter Model 1",
+        name: "Conductivity / TDS Indicator C181",
         link: "/products/Conductivity-TDS-Indicator-C181", // Redirects to the product detail page
       },
       contact:
-        "Contact us today for the best TDS meters for your water treatment plant!",
+        "Need help matching the right cell constant to your water range? Talk to our Pune engineering team for sizing advice.",
     },
     benefits: {
       title: "Benefits of Using TDS Controllers",
       list: [
-        "Improved Water Quality – Ensures clean and purified water.",
-        "Cost Savings – Prevents equipment damage and reduces maintenance costs.",
-        "Energy Efficiency – Optimizes water purification for minimal energy use.",
-        "Automation & Remote Monitoring – Many models allow real-time monitoring.",
+        "Steadier Water Quality – Catch permeate spikes before off-spec water reaches storage tanks.",
+        "Lower Maintenance Overhead – Prevent mineral buildup inside downstream equipment and piping.",
+        "Smarter Plant Operation – Avoid unnecessary chemical dosing or premature membrane replacement.",
+        "Hands-Off Alarms – Relay outputs can sound alarms or actuate diversion valves automatically when limits are crossed.",
       ],
     },
     faqs: {
@@ -73,31 +73,30 @@ const content = {
         {
           question: "1. What is the ideal TDS level for drinking water?",
           answer:
-            "The Bureau of Indian Standards (BIS) recommends TDS levels below 500 mg/L for safe drinking water.",
+            "The Bureau of Indian Standards (BIS) sets 500 mg/L as the acceptable limit for drinking water when alternative sources are available.",
         },
         {
-          question: "2. Can a TDS controller remove dissolved solids?",
+          question: "2. Does a TDS controller actually remove dissolved solids?",
           answer:
-            "No, a TDS controller measures and regulates TDS levels. Filtration systems like RO filters are needed to remove excess TDS.",
+            "No. A controller measures TDS and triggers alarms or valves when readings drift. Physical removal still happens in your RO membranes, DM resin beds, or distillation stage.",
         },
         {
           question:
-            "3. Where can I buy industrial TDS controllers in Pune, Maharashtra?",
+            "3. Where can I source industrial TDS controllers in Pune?",
           answer:
-            "We offer high-quality TDS meters in Pune. Contact us today for more details!",
+            "Nuclus Control manufactures and supplies the C181 Conductivity / TDS Indicator from Pune, with shipping across India. Share your expected range and line connection details for a quote.",
         },
       ],
     },
     conclusion: {
       title: "Conclusion",
       paragraphs: [
-        "TDS controllers play a crucial role in water treatment plants, industries, and municipal water systems by ensuring safe, clean, and efficient water purification.",
-        "If you need top-quality TDS controllers in Pune, Maharashtra, India, we provide reliable industrial TDS meters.",
-        "Contact us today for the best solutions!",
+        "Continuous TDS monitoring takes the guesswork out of running a water treatment plant. Instead of reacting after scale builds up or a batch goes out of spec, operators see drift as soon as it starts.",
+        "If you are specifying instrumentation for a new RO, DM, or utility skid—or replacing an older handheld routine—reach out to Nuclus Control for details on the C181 Conductivity / TDS Indicator.",
       ],
     },
   },
-  footer: "&copy; 2025 TDS Controllers. All Rights Reserved.",
+  footer: "&copy; 2025 Nuclus Control. All Rights Reserved.",
 };
 
 // FAQ Item component with toggle functionality

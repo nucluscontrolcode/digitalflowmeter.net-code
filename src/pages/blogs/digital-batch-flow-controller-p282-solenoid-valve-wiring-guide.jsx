@@ -65,7 +65,7 @@ const articleSchema = {
   author: { "@type": "Organization", name: "Nuclus Control", url: "https://digitalflowmeter.net/" },
   publisher: { "@type": "Organization", name: "Nuclus Control", url: "https://digitalflowmeter.net/" },
   datePublished: "2026-12-23",
-  dateModified: "2026-12-23",
+  dateModified: "2026-12-28",
   mainEntityOfPage: CANONICAL_URL,
   image: "https://digitalflowmeter.net/images/blogs/p282-batch-solenoid-wiring.webp",
 };
@@ -199,24 +199,25 @@ export default function P282BatchWiringGuide() {
             <figure style={{ margin: "18px 0", textAlign: "center" }}>
               <img
                 src="/images/blogs/p282-rear-wiring-closeup.webp"
-                alt="Rear cable gland wiring diagram of Nuclus DigiFlow P282 showing Sensor Input, Relay 1 O/P to 230V AC solenoid valve, and Supply 230 VAC"
+                alt="Rear cable gland wiring diagram of Nuclus DigiFlow P282 showing Sensor Input, potential-free Relay 1 and Relay 2 series loop via external AC/DC power to solenoid valve, and 230V AC supply"
                 style={{ width: "100%", borderRadius: "10px", border: "1px solid #e2e8f0" }}
                 loading="lazy"
               />
               <figcaption style={{ fontSize: "0.9rem", color: "#475569", marginTop: "8px" }}>
-                Nuclus DigiFlow P282 rear cable glands: 12V DC sensor input, 5A potential-free Relay 1 output to solenoid valve, and 230V AC mains supply (relay only — no RS485/IoT).
+                Nuclus DigiFlow P282 rear cable glands and potential-free series relay loop: 230V AC or external AC/DC power wired through Relay 1 (P → NO) to the solenoid valve/pump (relay only — no RS485/IoT).
               </figcaption>
             </figure>
             <ol>
-              <li><strong>Controller Power Supply:</strong> Connect <strong>230V AC</strong> mains (with a 2A MCB or fuse protection) to the P282 power terminals.</li>
-              <li><strong>Sensor Excitation (12V DC):</strong> Wire the 3-core shielded cable from the P812 sensor (+12V DC supply, Pulse Signal, Ground) directly to the P282 sensor input block. Route sensor cables away from high-current VFD or motor power lines.</li>
-              <li><strong>5A Potential-Free Relay to Solenoid Valve:</strong>
+              <li><strong>Controller Power Supply:</strong> Bring <strong>230V AC</strong> mains through a small MCB or fuse into the P282 power terminals.</li>
+              <li><strong>Sensor Excitation (12V DC):</strong> Run the 3-core shielded cable from the P812 sensor (+12V DC, Pulse Signal, Ground) to the rear sensor input block. Keep it routed apart from VFD or heavy motor cables.</li>
+              <li><strong>5A Potential-Free Relay Series Loop:</strong>
                 <ul>
-                  <li>For a <strong>230V AC solenoid valve</strong> (coil current &lt; 2A): Wire Live (L) into Relay <strong>COM</strong>, connect Relay <strong>NO (Normally Open)</strong> to one side of the solenoid coil, and connect the other coil terminal to Neutral (N).</li>
-                  <li>For a <strong>high-current pump motor</strong>: Use the P282 relay to energize an intermediate <strong>contactor coil</strong> rather than switching motor load directly.</li>
+                  <li>The P282 relay does <strong>not</strong> output power by itself—it acts as a dry switch rated up to <strong>5 A @ 230V AC</strong>.</li>
+                  <li>Feed <strong>230V AC or external AC/DC power (+)</strong> into Relay 1 <strong>P (Common)</strong>, run Relay 1 <strong>NO (Normally Open)</strong> to the solenoid valve or pump <strong>(+)</strong> terminal, and return the valve <strong>(−)</strong> straight back to external power <strong>(−)</strong>.</li>
+                  <li>For loads drawing more than 5 A (such as larger pump motors), switch an external heavy-duty contactor coil instead of driving the motor directly.</li>
                 </ul>
               </li>
-              <li><strong>Surge Suppression:</strong> Fit an RC snubber (for AC coils) or flyback diode (for 24V DC coils) across inductive solenoid coils to eliminate electrical noise and extend relay contact life.</li>
+              <li><strong>Surge Suppression:</strong> Fit an RC snubber across AC solenoid coils (or a flyback diode on 24V DC coils) to suppress switching noise and extend relay contact life.</li>
             </ol>
           </section>
 
