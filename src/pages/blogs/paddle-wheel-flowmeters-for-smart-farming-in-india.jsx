@@ -98,14 +98,43 @@ const content2 = {
   footer: "&copy; 2025 Nuclus Control. All Rights Reserved."
 };
 
+const CANONICAL_URL =
+  "https://digitalflowmeter.net/blogs/paddle-wheel-flowmeters-for-smart-farming-in-india/";
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: content2.hero.title,
+  description:
+    "Track drip irrigation, fertigation, and borewell volume with PP/SS316 paddle wheel flowmeters (15–100 NB) using RS485 MODBUS (P383) or 5A relay control (P282).",
+  author: { "@type": "Organization", name: "Nuclus Control", url: "https://digitalflowmeter.net/" },
+  publisher: { "@type": "Organization", name: "Nuclus Control", url: "https://digitalflowmeter.net/" },
+  datePublished: "2023-04-01",
+  dateModified: "2026-12-28",
+  mainEntityOfPage: CANONICAL_URL,
+  image: "https://digitalflowmeter.net/smartfarming.webp",
+};
+
 const Blog2 = () => {
   const { hero, toc, sections } = content2;
   return (
     <div className="blog1-container">
       <Helmet>
-        <title>{hero.title} | NUCLUS CONTROL</title>
-        <meta name="description" content={hero.description} />
-        <link rel="canonical" href="https://digitalflowmeter.net/blogs/paddle-wheel-flowmeters-for-smart-farming-in-india/" />
+        <title>Paddle Wheel Flowmeters for Smart Farming (RS485, 15–100 NB) | Nuclus Control</title>
+        <meta
+          name="description"
+          content="Measure irrigation, fertigation & borewell flow with PP/SS316 paddle wheel meters (15–100 NB). Choose P383 (RS485 MODBUS) or P282 (5A relay). Made in Pune, India."
+        />
+        <link rel="canonical" href={CANONICAL_URL} />
+        <meta property="og:title" content="Paddle Wheel Flowmeters for Smart Farming in India" />
+        <meta
+          property="og:description"
+          content="Practical irrigation flow metering with local LCD, P282 relay control, or P383 RS485 MODBUS telemetry."
+        />
+        <meta property="og:type" content="article" />
+        <meta property="og:url" content={CANONICAL_URL} />
+        <meta property="og:image" content="https://digitalflowmeter.net/smartfarming.webp" />
+        <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
       </Helmet>
       {/* Hero Section */}
       <header className="hero-section">
@@ -178,12 +207,24 @@ const Blog2 = () => {
               {sectionData.product && (
                 <div className="product-images">
                   <div className="product-card">
-                    <Link to={sectionData.product.link}>
-                      <img src={sectionData.product.image} alt="Paddle Wheel Flowmeter" />
+                    <Link to="/products/Digital-Flow-Transmitter-P383-SS/">
+                      <img src={sectionData.product.image} alt="Nuclus DigiFlow P383-SS Paddle Wheel Flow Transmitter" />
                       <p>{sectionData.product.text}</p>
                     </Link>
                   </div>
                 </div>
+              )}
+              {sectionId === "conclusion" && (
+                <p>
+                  Compare models directly:{" "}
+                  <Link to="/products/Digital-Flow-Transmitter-P383-PP/">P383-PP (4–20 mA / RS485)</Link>,{" "}
+                  <Link to="/products/Digital-Flow-Controller-P282-PP/">P282-PP (5A Relay Batching)</Link>, and{" "}
+                  <Link to="/products/Battery-Operated-Digital-Flow-Meter/">Battery-Operated Flow Meter</Link>.
+                  For PLC wiring tips, read our{" "}
+                  <Link to="/blogs/4-20ma-vs-rs485-modbus-flow-transmitter-plc-scada-guide/">
+                    4–20 mA vs. RS485 MODBUS guide
+                  </Link>.
+                </p>
               )}
             </section>
           ))}

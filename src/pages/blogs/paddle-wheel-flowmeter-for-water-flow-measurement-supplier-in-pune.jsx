@@ -8,7 +8,7 @@ const content4 = {
       "Paddle Wheel Flowmeter for Water Flow Measurement – Supplier in Pune",
     description:
       "Sourcing a paddle wheel flowmeter in Pune? Here is how these sensors work, where they make the most sense on industrial water lines, and what to check before ordering from a local manufacturer.",
-    image: "public/paddle_wheel_supplier.webp", // Update this path to your hero image
+    image: "/p282ssfieldmount.webp",
   },
   toc: [
     { id: "introduction", text: "Introduction" },
@@ -169,14 +169,54 @@ const FAQItem = ({ question, answer }) => {
   );
 };
 
+const CANONICAL_URL =
+  "https://digitalflowmeter.net/blogs/paddle-wheel-flowmeter-for-water-flow-measurement-supplier-in-pune/";
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: content4.hero.title,
+  description:
+    "Direct manufacturer guide to PP & SS316 paddle wheel flowmeters in Pune (15–100 NB, ±0.5% FSD) — covering P181, P282 (5A relay), and P383 (4–20 mA / RS485).",
+  author: { "@type": "Organization", name: "Nuclus Control", url: "https://digitalflowmeter.net/" },
+  publisher: { "@type": "Organization", name: "Nuclus Control", url: "https://digitalflowmeter.net/" },
+  datePublished: "2023-05-01",
+  dateModified: "2026-12-28",
+  mainEntityOfPage: CANONICAL_URL,
+  image: "https://digitalflowmeter.net/p282ssfieldmount.webp",
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: content4.sections.faqs.items.map((faq) => ({
+    "@type": "Question",
+    name: faq.question.replace(/^\d+\.\s*/, ""),
+    acceptedAnswer: { "@type": "Answer", text: faq.answer },
+  })),
+};
+
 const Blog4 = () => {
   const { hero, toc, sections } = content4;
   return (
     <div className="blog1-container">
       <Helmet>
-        <title>{hero.title} | Nuclus Control</title>
-        <meta name="description" content={hero.description} />
-        <link rel="canonical" href="https://digitalflowmeter.net/blogs/paddle-wheel-flowmeter-for-water-flow-measurement-supplier-in-pune/" />
+        <title>Paddle Wheel Flowmeter Supplier in Pune (15–100 NB, PP/SS316) | Nuclus Control</title>
+        <meta
+          name="description"
+          content="Industrial paddle wheel flowmeter manufacturer in Pune. PP & SS316 sensors (15–100 NB, ±0.5% FSD) with P181 display, P282 relay, or P383 4–20 mA / RS485 output."
+        />
+        <link rel="canonical" href={CANONICAL_URL} />
+        <meta property="og:title" content="Paddle Wheel Flowmeter Supplier in Pune (15–100 NB, PP/SS316)" />
+        <meta
+          property="og:description"
+          content="How to select PP vs. SS316 paddle wheel flowmeters and P181/P282/P383 electronics directly from a Pune manufacturer."
+        />
+        <meta property="og:type" content="article" />
+        <meta property="og:url" content={CANONICAL_URL} />
+        <meta property="og:image" content="https://digitalflowmeter.net/p282ssfieldmount.webp" />
+        <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
+        <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
       {/* Hero Section */}
       <header className="hero-section">
@@ -310,16 +350,23 @@ const Blog4 = () => {
             {sections.products.product && (
               <div className="product-images">
                 <div className="product-card">
-                  <Link to={sections.products.product.link}>
+                  <Link to="/products/Digital-Flow-Controller-P282-SS/">
                     <img
                       src={sections.products.product.image}
-                      alt="Paddle Wheel Flowmeter"
+                      alt="Nuclus DigiFlow P282-SS Paddle Wheel Flowmeter"
                     />
                     <p>{sections.products.product.text}</p>
                   </Link>
                 </div>
               </div>
             )}
+            <p>
+              Browse full specs:{" "}
+              <Link to="/products/Digital-Flow-Indicator-P181-SS/">DigiFlow P181-SS</Link>,{" "}
+              <Link to="/products/Digital-Flow-Controller-P282-SS/">DigiFlow P282-SS</Link>,{" "}
+              <Link to="/products/Digital-Flow-Transmitter-P383-SS/">DigiFlow P383-SS</Link>, and{" "}
+              <Link to="/products/Paddle-Wheel-Flow-Sensor-Polypropylene/">P812-PP Sensor</Link>.
+            </p>
           </section>
 
           {/* FAQs Section */}

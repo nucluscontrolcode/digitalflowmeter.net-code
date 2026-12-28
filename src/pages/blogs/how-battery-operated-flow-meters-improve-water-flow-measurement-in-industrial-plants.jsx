@@ -131,14 +131,54 @@ const FAQItem = ({ question, answer }) => {
   );
 };
 
+const CANONICAL_URL =
+  "https://digitalflowmeter.net/blogs/how-battery-operated-flow-meters-improve-water-flow-measurement-in-industrial-plants/";
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: content3.hero.title,
+  description:
+    "Remote industrial water line with no power? See how IP65 battery-operated digital flow meters (2×1.5V AA, ±2.5% accuracy, 7-digit LCD) eliminate cabling costs.",
+  author: { "@type": "Organization", name: "Nuclus Control", url: "https://digitalflowmeter.net/" },
+  publisher: { "@type": "Organization", name: "Nuclus Control", url: "https://digitalflowmeter.net/" },
+  datePublished: "2023-04-15",
+  dateModified: "2026-12-28",
+  mainEntityOfPage: CANONICAL_URL,
+  image: "https://digitalflowmeter.net/industryh.webp",
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: content3.sections.faqs.items.map((faq) => ({
+    "@type": "Question",
+    name: faq.question.replace(/^\d+\.\s*/, ""),
+    acceptedAnswer: { "@type": "Answer", text: faq.answer },
+  })),
+};
+
 const Blog3 = () => {
   const { hero, toc, sections } = content3;
   return (
     <div className="blog1-container">
       <Helmet>
-        <title>{hero.title} | Nuclus Control</title>
-        <meta name="description" content={hero.description} />
-        <link rel="canonical" href="https://digitalflowmeter.net/blogs/how-battery-operated-flow-meters-improve-water-flow-measurement-in-industrial-plants/" />
+        <title>Battery Operated Flow Meters for Plants (IP65, ±2.5%) | Nuclus Control</title>
+        <meta
+          name="description"
+          content="Remote water line with no power? Nuclus IP65 battery-operated flow meters run on 2×1.5V batteries with a 7-digit LCD and 360° rotating display. Built in Pune, India."
+        />
+        <link rel="canonical" href={CANONICAL_URL} />
+        <meta property="og:title" content="Battery Operated Flow Meters for Industrial Plants (IP65, ±2.5%)" />
+        <meta
+          property="og:description"
+          content="Skip electrical trenching on remote water lines. Learn where battery-operated flow meters fit in industrial plants."
+        />
+        <meta property="og:type" content="article" />
+        <meta property="og:url" content={CANONICAL_URL} />
+        <meta property="og:image" content="https://digitalflowmeter.net/industryh.webp" />
+        <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
+        <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
       {/* Hero Section */}
       <header className="hero-section">
@@ -227,13 +267,23 @@ const Blog3 = () => {
               {sections.products.product && (
                 <div className="product-images">
                   <div className="product-card">
-                    <Link to={sections.products.product.link}>
-                      <img src={sections.products.product.image} alt="Battery Operated Flow Meter" />
+                    <Link to="/products/Battery-Operated-Digital-Flow-Meter/">
+                      <img src={sections.products.product.image} alt="Nuclus Battery Operated Digital Flow Meter" />
                       <p>{sections.products.product.text}</p>
                     </Link>
                   </div>
                 </div>
               )}
+              <p>
+                Need relay batch shutoff or PLC connectivity instead? Compare our powered{" "}
+                <Link to="/products/Digital-Flow-Controller-P282-PP/">DigiFlow P282-PP (5A Relay)</Link>{" "}
+                and{" "}
+                <Link to="/products/Digital-Flow-Transmitter-P383-SS/">DigiFlow P383-SS (4–20 mA / RS485)</Link>,
+                or read our{" "}
+                <Link to="/blogs/paddle-wheel-vs-electromagnetic-flow-meter/">
+                  Paddle Wheel vs. Electromagnetic Flow Meter guide
+                </Link>.
+              </p>
             </section>
           )}
 

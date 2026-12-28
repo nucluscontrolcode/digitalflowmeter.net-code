@@ -119,14 +119,54 @@ const FAQItem = ({ question, answer }) => {
   );
 };
 
+const CANONICAL_URL =
+  "https://digitalflowmeter.net/blogs/tds-controllers-for-water-treatment-plants/";
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: content.hero.title,
+  description:
+    "How inline TDS & conductivity controllers (0.01 / 0.10 / 1.00 cell constants) protect RO membranes, boilers, and drinking-water lines in industrial treatment plants.",
+  author: { "@type": "Organization", name: "Nuclus Control", url: "https://digitalflowmeter.net/" },
+  publisher: { "@type": "Organization", name: "Nuclus Control", url: "https://digitalflowmeter.net/" },
+  datePublished: "2023-03-15",
+  dateModified: "2026-12-28",
+  mainEntityOfPage: CANONICAL_URL,
+  image: "https://digitalflowmeter.net/distilationplantblog.webp",
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: content.sections.faqs.items.map((faq) => ({
+    "@type": "Question",
+    name: faq.question.replace(/^\d+\.\s*/, ""),
+    acceptedAnswer: { "@type": "Answer", text: faq.answer },
+  })),
+};
+
 const Blog1 = () => {
   const { hero, toc, sections } = content;
   return (
     <div className="blog1-container">
       <Helmet>
-        <title>{hero.title} | NUCLUS CONTROL</title>
-        <meta name="description" content={hero.description} />
-        <link rel="canonical" href="https://digitalflowmeter.net/blogs/tds-controllers-for-water-treatment-plants/" />
+        <title>TDS Controllers for Water Treatment Plants (RO / DM) | Nuclus Control</title>
+        <meta
+          name="description"
+          content="Protect RO membranes and boilers from scaling with inline TDS & conductivity controllers (C181, cell constants 0.01–1.00). Made in Pune, India — pan-India shipping."
+        />
+        <link rel="canonical" href={CANONICAL_URL} />
+        <meta property="og:title" content="TDS Controllers for Water Treatment Plants (RO & DM)" />
+        <meta
+          property="og:description"
+          content="Why continuous TDS monitoring beats handheld spot checks on RO, DM, and boiler makeup lines."
+        />
+        <meta property="og:type" content="article" />
+        <meta property="og:url" content={CANONICAL_URL} />
+        <meta property="og:image" content="https://digitalflowmeter.net/distilationplantblog.webp" />
+        <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
+        <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
       {/* Hero Section */}
       <header className="hero-section">
@@ -204,7 +244,7 @@ const Blog1 = () => {
             </p>
             <div className="product-images">
               <div className="product-card">
-                <Link to={sections.showcasing.product.link}>
+                <Link to="/products/Conductivity-TDS-Indicator-C181/">
                   <img
                     src={sections.showcasing.product.image}
                     alt="Nuclus C181 Conductivity and TDS Controller for Water Treatment"
@@ -215,6 +255,15 @@ const Blog1 = () => {
             </div>
             <p>
               <strong>{sections.showcasing.contact}</strong>
+            </p>
+            <p>
+              Pairing TDS monitoring with flow tracking on an RO skid? Check our{" "}
+              <Link to="/products/Digital-Flow-Indicator-P181-PP/">DigiFlow P181-PP</Link>,{" "}
+              <Link to="/products/Digital-Flow-Controller-P282-PP/">P282-PP Batch Controller</Link>,
+              and{" "}
+              <Link to="/blogs/paddle-wheel-flow-meter-for-ro-and-dm-plants/">
+                RO &amp; DM Flow Meter Sizing Guide
+              </Link>.
             </p>
           </section>
 
