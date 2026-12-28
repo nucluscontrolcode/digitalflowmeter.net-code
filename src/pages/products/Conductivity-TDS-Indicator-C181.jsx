@@ -95,8 +95,11 @@ const C181 = () => {
   return (
     <div id="details-view" className="product-details">
       <Helmet>
-        <title>{product.title} | Nuclus Control</title>
-        <meta name="description" content={product.description} />
+        <title>Conductivity &amp; TDS Indicator C181 (RO/DM, IP65) | India</title>
+        <meta
+          name="description"
+          content="Inline digital Conductivity & TDS indicator (C181) for RO, DM & water treatment plants. 70–270V AC SMPS, IP65 housing, backlit LCD, password-protected calibration."
+        />
         <link rel="canonical" href="https://digitalflowmeter.net/products/Conductivity-TDS-Indicator-C181/" />
       </Helmet>
       <header className="details-header">

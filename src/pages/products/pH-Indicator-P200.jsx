@@ -98,8 +98,11 @@ const P200 = () => {
   return (
     <div id="details-view" className="product-details">
       <Helmet>
-        <title>{product.title} | Nuclus Control</title>
-        <meta name="description" content={product.description} />
+        <title>Online pH Indicator P200 (0–14 pH, ±0.02 pH) | India</title>
+        <meta
+          name="description"
+          content="Industrial online pH indicator (P200) for water & effluent plants. 0–14 pH range, 0.01 pH resolution, ±0.02 pH accuracy, 4-digit LED display, 230V AC supply."
+        />
         <link rel="canonical" href="https://digitalflowmeter.net/products/pH-Indicator-P200/" />
       </Helmet>
       <header className="details-header">

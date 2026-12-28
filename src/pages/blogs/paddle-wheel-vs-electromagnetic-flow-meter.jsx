@@ -198,7 +198,7 @@ const PaddleWheelVsElectromagneticBlog = () => {
           <div className="hero-image">
             <img
               src="/images/blogs/paddle-vs-em-flow-meter.webp"
-              alt="Cutaway comparison between Paddle Wheel Flow Sensor and Electromagnetic Flow Meter by Nuclus Control"
+              alt="Paddle wheel flow meter working principle cutaway showing insertion paddle wheel rotor vs full-bore electromagnetic flow meter for 15–100 NB pipelines in India"
             />
           </div>
         </div>
@@ -242,11 +242,11 @@ const PaddleWheelVsElectromagneticBlog = () => {
           </section>
 
           <section id="how-they-work" className="section">
-            <h2>How Each Technology Works</h2>
+            <h2>Paddle Wheel Flow Meter Working Principle vs. Electromagnetic</h2>
             <figure style={{ margin: "20px 0", textAlign: "center" }}>
               <img
                 src="/images/blogs/paddle-vs-em-flow-meter.webp"
-                alt="Technical cutaway: Paddle wheel rotor sensor vs full-bore electromagnetic coil flow meter"
+                alt="Paddle wheel flow meter working principle diagram: insertion paddle wheel rotor (P-812) generating pulses vs full-bore electromagnetic flow meter (EM-500) for Indian industrial pipes"
                 style={{
                   width: "100%",
                   borderRadius: "10px",
@@ -260,14 +260,17 @@ const PaddleWheelVsElectromagneticBlog = () => {
                   marginTop: "8px",
                 }}
               >
-                Top: Insertion Paddle Wheel Flow Sensor in clean flow. Bottom:
-                Full-bore Electromagnetic Flow Meter with zero moving parts.
+                Paddle wheel flow meter working principle (top): insertion
+                4-blade paddle wheel rotor (P-812) spinning with clean water
+                velocity on 15–100 NB lines (230V AC DigiFlow electronics).
+                Bottom: full-bore electromagnetic flow meter (EM-500) with zero
+                moving parts.
               </figcaption>
             </figure>
             <ol>
               <li>
-                <strong className="highlight">Paddle Wheel Flow Meter:</strong>{" "}
-                A compact rotor (available in{" "}
+                <strong className="highlight">Paddle Wheel Flow Meter Working Principle:</strong>{" "}
+                A compact paddle wheel rotor (available in{" "}
                 <Link to="/products/Paddle-Wheel-Flow-Sensor-Polypropylene">
                   Polypropylene (PP)
                 </Link>{" "}
@@ -275,11 +278,11 @@ const PaddleWheelVsElectromagneticBlog = () => {
                 <Link to="/products/Paddle-Wheel-Flow-Sensor-Stainless-Steel-316">
                   SS316
                 </Link>
-                ) sits slightly inside the pipe stream via a saddle or tee fitting. As liquid flows past, the rotor spins at an RPM proportional to flow velocity, generating clean pulses read by the digital indicator, controller, or transmitter.
+                ) sits slightly inside the pipe stream via a saddle or tee fitting. As liquid flows past, the paddle rotor spins at an RPM proportional to flow velocity, generating clean pulses read by the 230V AC digital indicator, controller, or transmitter.
               </li>
               <li>
                 <strong className="highlight">
-                  Electromagnetic (Mag) Flow Meter:
+                  Electromagnetic (Mag) Flow Meter Working Principle:
                 </strong>{" "}
                 External coils generate a controlled magnetic field across an insulated, obstruction-free pipe liner. As conductive liquid passes through, electrodes sense a voltage directly proportional to average flow velocity—with nothing protruding into the pipe.
               </li>

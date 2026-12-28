@@ -96,8 +96,11 @@ const P812_SS = () => {
   return (
     <div id="details-view" className="product-details">
       <Helmet>
-        <title>{product.title} | Nuclus Control</title>
-        <meta name="description" content={product.description} />
+        <title>Paddle Wheel Flow Sensor P812 SS316 (15–300 NB, 12 bar) | India</title>
+        <meta
+          name="description"
+          content="Stainless Steel 316 insertion paddle wheel flow sensor (P812) for 15–300 NB pipes (0.5–5 m/s). ±1% linearity, 12 bar max @ 25°C, -10°C to 100°C, 10–24 VDC."
+        />
         <link rel="canonical" href="https://digitalflowmeter.net/products/Paddle-Wheel-Flow-Sensor-Stainless-Steel-316/" />
       </Helmet>
       <header className="details-header">

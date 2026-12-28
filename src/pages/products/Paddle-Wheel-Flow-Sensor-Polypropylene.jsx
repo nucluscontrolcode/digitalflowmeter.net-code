@@ -103,8 +103,11 @@ const P812_PP = () => {
   return (
     <div id="details-view" className="product-details">
       <Helmet>
-        <title>{product.title} | Nuclus Control</title>
-        <meta name="description" content={product.description} />
+        <title>Paddle Wheel Flow Sensor P812 PP (15–300 NB, 10 bar) | India</title>
+        <meta
+          name="description"
+          content="Polypropylene (PP) insertion paddle wheel flow sensor (P812) for 15–300 NB pipes (0.5–5 m/s). ±1% linearity, ±0.5% repeatability, 10 bar max, 10–24 VDC."
+        />
         <link rel="canonical" href="https://digitalflowmeter.net/products/Paddle-Wheel-Flow-Sensor-Polypropylene/" />
       </Helmet>
       <header className="details-header">

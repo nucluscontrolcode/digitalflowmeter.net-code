@@ -106,8 +106,11 @@ const P181_SS = () => {
   return (
     <div id="details-view" className="product-details">
       <Helmet>
-        <title>{product.title} | Nuclus Control</title>
-        <meta name="description" content={product.description} />
+        <title>Digital Flow Rate Indicator P181 SS316 (15–100 NB, IP65) | India</title>
+        <meta
+          name="description"
+          content="Industrial SS316 digital flow rate indicator (P181) for 15–100 NB pipelines (0.26–140 m³/hr). Backlit LCD, ±1% FSD accuracy, 230V AC supply, field & panel mount."
+        />
         <link rel="canonical" href="https://digitalflowmeter.net/products/Digital-Flow-Indicator-P181-SS/" />
       </Helmet>
       <header className="details-header">

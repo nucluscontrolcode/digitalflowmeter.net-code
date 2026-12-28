@@ -106,8 +106,11 @@ const P300 = () => {
   return (
     <div id="details-view" className="product-details">
       <Helmet>
-        <title>{product.title} | Nuclus Control</title>
-        <meta name="description" content={product.description} />
+        <title>Online pH Transmitter P300 (0–14 pH, ±0.02 pH) | India</title>
+        <meta
+          name="description"
+          content="Industrial online pH transmitter (P300) for WTP/ETP dosing & PLC/SCADA loops. 0–14 pH range, 0.01 pH resolution, ±0.02 pH accuracy, 4-digit LED, 230V AC."
+        />
         <link rel="canonical" href="https://digitalflowmeter.net/products/pH-Transmitter-P300/" />
       </Helmet>
       <header className="details-header">

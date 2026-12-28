@@ -39,7 +39,7 @@ const P383_PP = () => {
         "Sensor Supply": "12 VDC(±10%) , 30 mA.",
         "Supply Voltage": "230 V AC / 24 V DC",
         Output:
-          "1) 4 to 20 mA output ( self Power )/ RS 232 / RS485 _ _ 2) 5A pot. Free contact @ 230 VAC .",
+          "1) Either 4–20 mA output (self-powered) or RS485 MODBUS RTU (RS 232 optional)  2) 5A potential-free contact @ 230 VAC.",
       },
     },
     material: {
@@ -108,8 +108,11 @@ const P383_PP = () => {
   return (
     <div id="details-view" className="product-details">
       <Helmet>
-        <title>{product.title} | Nuclus Control</title>
-        <meta name="description" content={product.description} />
+        <title>Digital Flow Transmitter P383 PP (4–20 mA / RS485, 15–100 NB) | India</title>
+        <meta
+          name="description"
+          content="Polypropylene (PP) digital flow transmitter (P383) for RO, DM & chemical lines (15–100 NB). Order with either 4–20 mA or RS485 MODBUS RTU, ±0.5% FSD, IP65."
+        />
         <link rel="canonical" href="https://digitalflowmeter.net/products/Digital-Flow-Transmitter-P383-PP/" />
       </Helmet>
       <header className="details-header">

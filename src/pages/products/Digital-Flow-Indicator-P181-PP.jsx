@@ -106,8 +106,11 @@ const P181_PP = () => {
   return (
     <div id="details-view" className="product-details">
       <Helmet>
-        <title>{product.title} | Nuclus Control</title>
-        <meta name="description" content={product.description} />
+        <title>Digital Flow Rate Indicator P181 PP (RO/DM, 15–100 NB) | India</title>
+        <meta
+          name="description"
+          content="Polypropylene (PP) digital flow rate indicator (P181) for RO, DM & mild chemical lines (15–100 NB). Backlit LCD, programmable scale factor, 230V AC, IP65 mount."
+        />
         <link rel="canonical" href="https://digitalflowmeter.net/products/Digital-Flow-Indicator-P181-PP/" />
       </Helmet>
       <header className="details-header">

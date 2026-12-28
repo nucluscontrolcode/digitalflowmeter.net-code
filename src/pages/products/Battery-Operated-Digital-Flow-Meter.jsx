@@ -94,8 +94,11 @@ const BAT_001 = () => {
   return (
     <div id="details-view" className="product-details">
       <Helmet>
-        <title>{product.title} | Nuclus Control</title>
-        <meta name="description" content={product.description} />
+        <title>Battery Operated Digital Flow Meter (IP65, 15–300 NB) | India</title>
+        <meta
+          name="description"
+          content="Standalone IP65 battery-operated water flow meter for 15–300 NB lines (0.5–5 m/s). Runs on 2×1.5V AA batteries with rate & totalizer LCD and 5 bar max rating."
+        />
         <link rel="canonical" href="https://digitalflowmeter.net/products/Battery-Operated-Digital-Flow-Meter/" />
       </Helmet>
       <header className="details-header">

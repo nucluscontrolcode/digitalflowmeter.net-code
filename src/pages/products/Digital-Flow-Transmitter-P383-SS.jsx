@@ -32,7 +32,7 @@ const P383_SS = () => {
       column2: {
         "Operating Temperature": "0 to 50°C",
         Protection: "IP65",
-        Output: "4-20mA Analog Signal",
+        Output: "Either 4–20 mA Analog or RS485 MODBUS RTU",
       },
     },
     electronics: {
@@ -41,7 +41,7 @@ const P383_SS = () => {
         "Sensor Supply": "12 VDC(±10%) , 30 mA.",
         "Supply Voltage": "230 V AC / 24 V DC",
         Output:
-          "1) 4 to 20 mA output ( self Power )/ RS 232 / RS485 _ _ 2) 5A pot. Free contact @ 230 VAC .",
+          "1) Either 4–20 mA output (self-powered) or RS485 MODBUS RTU (RS 232 optional)  2) 5A potential-free contact @ 230 VAC.",
       },
     },
     material: {
@@ -112,8 +112,11 @@ const P383_SS = () => {
   return (
     <div id="details-view" className="product-details">
       <Helmet>
-        <title>{product.title} | Nuclus Control</title>
-        <meta name="description" content={product.description} />
+        <title>Digital Flow Transmitter P383 SS316 (4–20 mA / RS485, 15–100 NB) | India</title>
+        <meta
+          name="description"
+          content="Industrial SS316 digital flow transmitter (P383) for 15–100 NB lines (0.26–140 m³/hr). Order with either 4–20 mA or RS485 MODBUS RTU, ±0.5% FSD, IP65 field/panel mount."
+        />
         <link rel="canonical" href="https://digitalflowmeter.net/products/Digital-Flow-Transmitter-P383-SS/" />
       </Helmet>
       <header className="details-header">

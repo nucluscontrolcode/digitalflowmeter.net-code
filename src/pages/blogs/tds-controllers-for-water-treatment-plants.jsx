@@ -13,6 +13,7 @@ const content = {
   },
   toc: [
     { id: "introduction", text: "Introduction to TDS Controllers" },
+    { id: "how-it-works", text: "How a TDS Controller Works in an RO / Water Purifier" },
     { id: "why-tds", text: "Why is TDS Control Important?" },
     { id: "factors", text: "Factors Affecting TDS Levels in Water" },
     { id: "showcasing", text: "Recommended TDS Instrument" },
@@ -26,6 +27,18 @@ const content = {
       paragraphs: [
         "Total Dissolved Solids (TDS) measure the combined concentration of dissolved minerals, salts, and inorganic ions in water. When TDS drifts up unchecked, operators usually notice the consequences quickly—scaled boiler tubes, fouled heat exchangers, off-taste drinking water, or RO membranes losing rejection efficiency.",
         "A dedicated TDS controller watches that number continuously instead of waiting for a once-a-shift handheld test. Paired with an inline conductivity cell, it alerts operators—or triggers a dump/diversion valve—the moment water quality moves outside your acceptable window.",
+      ],
+    },
+    "how-it-works": {
+      title: "How a TDS Controller Works in an RO / Water Purifier",
+      paragraphs: [
+        "Whether it sits on a small commercial water purifier or a 20,000 LPH industrial RO skid, an inline TDS controller follows the same four-step loop:",
+      ],
+      list: [
+        "Inline Conductivity Sensing: A two-electrode sensor cell mounted in the permeate or feed line sends a tiny AC signal through the water. Dissolved salts conduct electricity, so higher mineral content lets more current pass.",
+        "Conductivity-to-TDS Conversion: The controller reads that electrical conductivity (in µS/cm) and converts it into TDS (ppm or mg/L) using the sensor’s cell constant (such as 0.01, 0.10, or 1.00).",
+        "Setpoint Comparison: The live display value is compared continuously against your programmed high-TDS limit (for example, 50 ppm on an RO permeate line or 500 mg/L for BIS drinking-water checks).",
+        "Alarm or Valve Action: If water drifts above the setpoint—often from a worn RO membrane or leaking O-ring—the controller warns operators or triggers a diversion/dump valve so off-spec water stays out of the treated storage tank.",
       ],
     },
     "why-tds": {
@@ -202,6 +215,25 @@ const Blog1 = () => {
             {sections.introduction.paragraphs.map((para, idx) => (
               <p key={idx}>{para}</p>
             ))}
+          </section>
+
+          {/* How a TDS Controller Works */}
+          <section id="how-it-works" className="section">
+            <h2>{sections["how-it-works"].title}</h2>
+            {sections["how-it-works"].paragraphs.map((para, idx) => (
+              <p key={idx}>{para}</p>
+            ))}
+            <ol>
+              {sections["how-it-works"].list.map((item, idx) => {
+                const parts = item.split(":");
+                return (
+                  <li key={idx}>
+                    <strong className="highlight">{parts[0]}:</strong>{" "}
+                    {parts.slice(1).join(":")}
+                  </li>
+                );
+              })}
+            </ol>
           </section>
 
           {/* Why TDS Control Important */}

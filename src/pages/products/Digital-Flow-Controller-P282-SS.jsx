@@ -115,8 +115,11 @@ const P282_SS = () => {
   return (
     <div id="details-view" className="product-details">
       <Helmet>
-        <title>{product.title} | Nuclus Control</title>
-        <meta name="description" content={product.description} />
+        <title>Digital Flow Batch Controller P282 SS316 (5A Relay, 15–100 NB) | India</title>
+        <meta
+          name="description"
+          content="Industrial SS316 digital flow batch controller (P282) for 15–100 NB lines (0.26–140 m³/hr). Built-in 5A potential-free relay @ 230V AC, ±0.5% FSD, IP65 field/panel mount."
+        />
         <link rel="canonical" href="https://digitalflowmeter.net/products/Digital-Flow-Controller-P282-SS/" />
       </Helmet>
       <header className="details-header">

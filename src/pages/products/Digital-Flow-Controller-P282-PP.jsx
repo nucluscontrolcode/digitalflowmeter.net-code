@@ -118,8 +118,11 @@ const P282_PP = () => {
   return (
     <div id="details-view" className="product-details">
       <Helmet>
-        <title>{product.title} | Nuclus Control</title>
-        <meta name="description" content={product.description} />
+        <title>Digital Flow Batch Controller P282 PP (5A Relay, 15–100 NB) | India</title>
+        <meta
+          name="description"
+          content="Corrosion-resistant Polypropylene (PP) digital flow controller (P282) for RO/DM & chemical dosing (15–100 NB). 5A potential-free relay @ 230V AC, ±0.5% FSD, IP65."
+        />
         <link rel="canonical" href="https://digitalflowmeter.net/products/Digital-Flow-Controller-P282-PP/" />
       </Helmet>
       <header className="details-header">
